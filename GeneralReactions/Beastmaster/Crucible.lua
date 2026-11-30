@@ -1,7 +1,6 @@
 local tbl = 
 {
-	
-	{
+{
 		data = 
 		{
 			displayPath = "",
@@ -10,8 +9,8 @@ local tbl =
 		},
 		objectType = "folder",
 	},
-	
-	{
+
+{
 		data = 
 		{
 			displayPath = "Draws",
@@ -20,8 +19,8 @@ local tbl =
 		},
 		objectType = "folder",
 	},
-	
-	{
+
+{
 		data = 
 		{
 			actions = 
@@ -89,8 +88,8 @@ local tbl =
 			version = 2,
 		},
 	},
-	
-	{
+
+{
 		data = 
 		{
 			actions = 
@@ -145,8 +144,8 @@ local tbl =
 			version = 2,
 		},
 	},
-	
-	{
+
+{
 		data = 
 		{
 			actions = 
@@ -216,8 +215,8 @@ local tbl =
 			version = 2,
 		},
 	},
-	
-	{
+
+{
 		data = 
 		{
 			displayPath = "Draws",
@@ -226,8 +225,8 @@ local tbl =
 		},
 		objectType = "folder",
 	},
-	
-	{
+
+{
 		data = 
 		{
 			actions = 
@@ -331,8 +330,8 @@ local tbl =
 			version = 2,
 		},
 	},
-	
-	{
+
+{
 		data = 
 		{
 			displayPath = "Draws",
@@ -341,8 +340,8 @@ local tbl =
 		},
 		objectType = "folder",
 	},
-	
-	{
+
+{
 		data = 
 		{
 			actions = 
@@ -394,8 +393,8 @@ local tbl =
 			version = 2,
 		},
 	},
-	
-	{
+
+{
 		data = 
 		{
 			actions = 
@@ -448,8 +447,8 @@ local tbl =
 			version = 2,
 		},
 	},
-	
-	{
+
+{
 		data = 
 		{
 			displayPath = "Draws",
@@ -458,8 +457,8 @@ local tbl =
 		},
 		objectType = "folder",
 	},
-	
-	{
+
+{
 		data = 
 		{
 			actions = 
@@ -507,8 +506,8 @@ local tbl =
 			version = 2,
 		},
 	},
-	
-	{
+
+{
 		data = 
 		{
 			actions = 
@@ -558,8 +557,8 @@ local tbl =
 			version = 2,
 		},
 	},
-	
-	{
+
+{
 		data = 
 		{
 			actions = 
@@ -611,8 +610,8 @@ local tbl =
 			version = 2,
 		},
 	},
-	
-	{
+
+{
 		data = 
 		{
 			actions = 
@@ -664,8 +663,8 @@ local tbl =
 			version = 2,
 		},
 	},
-	
-	{
+
+{
 		data = 
 		{
 			actions = 
@@ -729,8 +728,8 @@ local tbl =
 			version = 2,
 		},
 	},
-	
-	{
+
+{
 		data = 
 		{
 			displayPath = "Draws",
@@ -739,8 +738,8 @@ local tbl =
 		},
 		objectType = "folder",
 	},
-	
-	{
+
+{
 		data = 
 		{
 			actions = 
@@ -790,7 +789,7 @@ local tbl =
 		},
 	},
 
-	{
+{
 		data = 
 		{
 			actions = 
@@ -800,9 +799,19 @@ local tbl =
 					data = 
 					{
 						aType = "Lua",
-						actionLua = "local flags = Argus2.RenderFlags\nlocal redDrawer = TensorCore.getCachedFlatDrawer(\n    0x000000FF,\n    nil,\n    0xFF0000FF,\n    nil,\n    0,\n    0,\n    flags.FLAG_WARP_TERRAIN\n)\nredDrawer:addTimedCenteredRect(4000, eventArgs.x, eventArgs.y, eventArgs.z, 5, 5, eventArgs.heading, 0, false, false, flags.FLAG_WARP_TERRAIN)\nredDrawer:addTimedCircle(7297, eventArgs.x, eventArgs.y, eventArgs.z, 12, 4000, false, false, flags.FLAG_WARP_TERRAIN)\n\nlocal x, z, marker = eventArgs.x, eventArgs.z, eventArgs.a5\nif marker == 4456451 and math.abs(x - 517.5) < 0.5 and math.abs(z + 430) < 0.5 then\n    local channel = 31\n    local drawY = eventArgs.y + 0.2\n    local delay, timeout = 4000, 7797\n    local baseDrawer = TensorCore.getStaticFlatDrawer(0x6000FF00, 1.5, channel, flags.FLAG_OCCLUSION_BASE)\n    local blockerDrawer = TensorCore.getStaticFlatDrawer(0, 0, channel, flags.FLAG_OCCLUDE)\n    baseDrawer:addTimedCenteredRect(timeout, 520, drawY, -420, 40, 20, 0, delay, false, true, flags.FLAG_OCCLUSION_BASE)\n    baseDrawer:addTimedCenteredRect(timeout, 507.5, drawY, -412.5, 5, 5, 0, delay, false, true, flags.FLAG_OCCLUSION_BASE)\n    baseDrawer:addTimedCenteredRect(timeout, 507.5, drawY, -422.5, 5, 5, 0, delay, false, true, flags.FLAG_OCCLUSION_BASE)\n    baseDrawer:addTimedCenteredRect(timeout, 532.5, drawY, -417.5, 5, 5, 0, delay, false, true, flags.FLAG_OCCLUSION_BASE)\n    baseDrawer:addTimedCenteredRect(timeout, 532.5, drawY, -427.5, 5, 5, 0, delay, false, true, flags.FLAG_OCCLUSION_BASE)\n    baseDrawer:addTimedCenteredRect(timeout, 519.75, drawY, -397.875, 4.25, 5, 0, delay, false, true, flags.FLAG_OCCLUSION_BASE)\n    baseDrawer:addTimedCenteredRect(timeout, 519.75, drawY, -442.125, 4.25, 5, 0, delay, false, true, flags.FLAG_OCCLUSION_BASE)\n    blockerDrawer:addTimedCircle(timeout, 522.5, drawY, -410, 12, delay, false, true, flags.FLAG_OCCLUDE)\n    blockerDrawer:addTimedCircle(timeout, 507.5, drawY, -412.5, 12, delay, false, true, flags.FLAG_OCCLUDE)\n    blockerDrawer:addTimedCircle(timeout, 532.5, drawY, -427.5, 12, delay, false, true, flags.FLAG_OCCLUDE)\n    blockerDrawer:addTimedCircle(timeout, 517.5, drawY, -430, 12, delay, false, true, flags.FLAG_OCCLUDE)\nend\nself.used = true",
+						actionLua = "local flags = Argus2.RenderFlags\nlocal redDrawer = TensorCore.getCachedFlatDrawer(\n    0x000000FF,\n    nil,\n    0xFF0000FF,\n    nil,\n    0,\n    0,\n    flags.FLAG_WARP_TERRAIN\n)\nredDrawer:addTimedCenteredRect(4000, eventArgs.x, eventArgs.y, eventArgs.z, 5, 5, eventArgs.heading, 0, false, false, flags.FLAG_WARP_TERRAIN)\nredDrawer:addTimedCircle(7297, eventArgs.x, eventArgs.y, eventArgs.z, 12, 4000, false, false, flags.FLAG_WARP_TERRAIN)\n\nlocal x, z, marker = eventArgs.x, eventArgs.z, eventArgs.a5\nlocal channel = 31\nlocal drawY = eventArgs.y + 0.2\nlocal delay, timeout = 4000, 7797\nlocal blockerDrawer = TensorCore.getStaticFlatDrawer(0, 0, channel, flags.FLAG_OCCLUDE)\n\n-- Every red circle follows its key spawn position, so cut it from the green mask there.\nblockerDrawer:addTimedCircle(timeout, x, drawY, z, 12, delay, false, true, flags.FLAG_OCCLUDE)\n\n-- Use the stable marker ID to draw one arena base, independent of its random position.\nif marker == 4456451 then\n    local baseDrawer = TensorCore.getCachedFlatDrawer(\n        0x0000FF00,\n        nil,\n        0xFF00FF00,\n        nil,\n        1.5,\n        channel,\n        flags.FLAG_OCCLUSION_BASE\n    )\n    baseDrawer:addTimedCenteredRect(timeout, 520, drawY, -420, 40, 20, 0, delay, false, true, flags.FLAG_OCCLUSION_BASE)\n    baseDrawer:addTimedCenteredRect(timeout, 507.5, drawY, -412.5, 5, 5, 0, delay, false, true, flags.FLAG_OCCLUSION_BASE)\n    baseDrawer:addTimedCenteredRect(timeout, 507.5, drawY, -422.5, 5, 5, 0, delay, false, true, flags.FLAG_OCCLUSION_BASE)\n    baseDrawer:addTimedCenteredRect(timeout, 532.5, drawY, -417.5, 5, 5, 0, delay, false, true, flags.FLAG_OCCLUSION_BASE)\n    baseDrawer:addTimedCenteredRect(timeout, 532.5, drawY, -427.5, 5, 5, 0, delay, false, true, flags.FLAG_OCCLUSION_BASE)\n    baseDrawer:addTimedCenteredRect(timeout, 519.75, drawY, -397.875, 4.25, 5, 0, delay, false, true, flags.FLAG_OCCLUSION_BASE)\n    baseDrawer:addTimedCenteredRect(timeout, 519.75, drawY, -442.125, 4.25, 5, 0, delay, false, true, flags.FLAG_OCCLUSION_BASE)\nend\n\nself.used = true",
 						conditions = 
 						{
+							
+							{
+								"4bffb473-428c-821f-b6ce-5f9b21cb3b70",
+								true,
+							},
+							
+							{
+								"f5b4f3d0-20c5-b259-8e11-6d60c5489725",
+								true,
+							},
 							
 							{
 								"0f5de426-4d84-a2f1-aa40-0b5e2364feff",
@@ -814,7 +823,7 @@ local tbl =
 								true,
 							},
 						},
-						name = "Draw Fetters Hazards & Safe Floor",
+						name = "Draw Safe Area + Danger Circles",
 						uuid = "580f448c-c3bf-2ebd-aef0-693def539975",
 						version = 2.1,
 					},
@@ -822,6 +831,41 @@ local tbl =
 			},
 			conditions = 
 			{
+				
+				{
+					data = 
+					{
+						category = "Self",
+						conditionType = 8,
+						dequeueIfLuaFalse = true,
+						localMapIDList = 
+						{
+							1339,
+							1340,
+							1341,
+							1342,
+							1343,
+						},
+						localmapid = 1343,
+						name = "Board 5",
+						uuid = "4bffb473-428c-821f-b6ce-5f9b21cb3b70",
+						version = 3,
+					},
+				},
+				
+				{
+					data = 
+					{
+						category = "Filter",
+						conditionType = 2,
+						contentid = 14693,
+						filterTargetType = "ContentID",
+						name = "Lauda the Spellcleaver",
+						partyTargetContentID = 14693,
+						uuid = "f5b4f3d0-20c5-b259-8e11-6d60c5489725",
+						version = 3,
+					},
+				},
 				
 				{
 					data = 
@@ -842,7 +886,6 @@ local tbl =
 					{
 						category = "Lua",
 						conditionLua = "return TensorReactions_CurrentCombatTimer >= 112 and TensorReactions_CurrentCombatTimer <= 130",
-						dequeueIfLuaFalse = true,
 						name = "Current Timer 112-130s",
 						uuid = "7884f449-59fc-322a-afb8-859ea3c22a04",
 						version = 3,
@@ -851,13 +894,13 @@ local tbl =
 			},
 			displayPath = "Draws/Deadly Demesne",
 			eventType = 29,
-			name = "Deadly Demesne 1 - Fetters",
-			uuid = "257dbe1b-c47c-a9fe-838f-b24fae0b2aee",
+			name = "Deadly Demesne - Fetters (Solo)",
+			uuid = "62f9e225-d23d-5626-9c63-bac4741e1860",
 			version = 2,
 		},
 	},
-	
-	{
+
+{
 		data = 
 		{
 			actions = 
@@ -867,9 +910,131 @@ local tbl =
 					data = 
 					{
 						aType = "Lua",
-						actionLua = "local flags = Argus2.RenderFlags\nlocal x, z, marker = eventArgs.x, eventArgs.z, eventArgs.a5\nlocal delay, timeout\nlocal drawCross\n\nlocal groupDD2 =\n    (marker == 4325379 and math.abs(x - 520) < 0.5 and math.abs(z + 400) < 0.5)\n    or (marker == 4259843 and math.abs(x - 530) < 0.5 and math.abs(z + 420) < 0.5)\n    or (marker == 4194307 and math.abs(x - 510) < 0.5 and math.abs(z + 430) < 0.5)\n\nlocal groupDD3 =\n    (marker == 4390915 and math.abs(x - 510) < 0.5 and math.abs(z + 400) < 0.5)\n    or (marker == 4325379 and math.abs(x - 530) < 0.5 and math.abs(z + 420) < 0.5)\n    or (marker == 4259843 and math.abs(x - 510) < 0.5 and math.abs(z + 420) < 0.5)\n    or (marker == 4194307 and math.abs(x - 520) < 0.5 and math.abs(z + 440) < 0.5)\n\nif groupDD2 then\n    delay, timeout, drawCross = 0, 12547, false\nelseif groupDD3 then\n    delay, timeout, drawCross = 7938, 4500, true\nelse\n    self.used = true\n    return\nend\n\nlocal drawY = eventArgs.y + 0.2\n\nif groupDD2 then\n    -- 15% opaque red at draw start, reaching solid red at the end.\n    local redDrawer = TensorCore.getCachedFlatDrawer(\n        0x260000FF,\n        nil,\n        0xFF0000FF,\n        nil,\n        0,\n        0,\n        flags.FLAG_WARP_TERRAIN\n    )\n\n    redDrawer:addTimedCenteredRect(timeout, x, drawY, z, 10, 10, 0, delay, false, true, flags.FLAG_WARP_TERRAIN)\n    redDrawer:addTimedCenteredRect(timeout, x - 10, drawY, z, 10, 10, 0, delay, false, true, flags.FLAG_WARP_TERRAIN)\n    redDrawer:addTimedCenteredRect(timeout, x + 10, drawY, z, 10, 10, 0, delay, false, true, flags.FLAG_WARP_TERRAIN)\n    redDrawer:addTimedCenteredRect(timeout, x, drawY, z - 10, 10, 10, 0, delay, false, true, flags.FLAG_WARP_TERRAIN)\n    redDrawer:addTimedCenteredRect(timeout, x, drawY, z + 10, 10, 10, 0, delay, false, true, flags.FLAG_WARP_TERRAIN)\n\n    -- The same arena base as the DD3 group, with cutouts for all DD2\n    -- danger tiles. Draw the base once from this group's sentinel marker.\n    if marker == 4194307 and math.abs(x - 510) < 0.5 and math.abs(z + 430) < 0.5 then\n        local channel = 31\n        local baseDrawer = TensorCore.getStaticFlatDrawer(\n            0x6000FF00,\n            1.5,\n            channel,\n            flags.FLAG_OCCLUSION_BASE\n        )\n        local blockerDrawer = TensorCore.getStaticFlatDrawer(\n            0,\n            0,\n            channel,\n            flags.FLAG_OCCLUDE\n        )\n\n        baseDrawer:addTimedCenteredRect(timeout, 520, drawY, -420, 40, 20, 0, 0, false, true, flags.FLAG_OCCLUSION_BASE)\n        baseDrawer:addTimedCenteredRect(timeout, 507.5, drawY, -412.5, 5, 5, 0, 0, false, true, flags.FLAG_OCCLUSION_BASE)\n        baseDrawer:addTimedCenteredRect(timeout, 507.5, drawY, -422.5, 5, 5, 0, 0, false, true, flags.FLAG_OCCLUSION_BASE)\n        baseDrawer:addTimedCenteredRect(timeout, 532.5, drawY, -417.5, 5, 5, 0, 0, false, true, flags.FLAG_OCCLUSION_BASE)\n        baseDrawer:addTimedCenteredRect(timeout, 532.5, drawY, -427.5, 5, 5, 0, 0, false, true, flags.FLAG_OCCLUSION_BASE)\n        baseDrawer:addTimedCenteredRect(timeout, 519.75, drawY, -397.875, 4.25, 5, 0, 0, false, true, flags.FLAG_OCCLUSION_BASE)\n        baseDrawer:addTimedCenteredRect(timeout, 519.75, drawY, -442.125, 4.25, 5, 0, 0, false, true, flags.FLAG_OCCLUSION_BASE)\n\n        blockerDrawer:addTimedCenteredRect(timeout, 520, drawY, -400, 10, 10, 0, 0, false, true, flags.FLAG_OCCLUDE)\n        blockerDrawer:addTimedCenteredRect(timeout, 510, drawY, -400, 10, 10, 0, 0, false, true, flags.FLAG_OCCLUDE)\n        blockerDrawer:addTimedCenteredRect(timeout, 530, drawY, -400, 10, 10, 0, 0, false, true, flags.FLAG_OCCLUDE)\n        blockerDrawer:addTimedCenteredRect(timeout, 520, drawY, -390, 10, 10, 0, 0, false, true, flags.FLAG_OCCLUDE)\n        blockerDrawer:addTimedCenteredRect(timeout, 520, drawY, -410, 10, 10, 0, 0, false, true, flags.FLAG_OCCLUDE)\n\n        blockerDrawer:addTimedCenteredRect(timeout, 530, drawY, -420, 10, 10, 0, 0, false, true, flags.FLAG_OCCLUDE)\n        blockerDrawer:addTimedCenteredRect(timeout, 520, drawY, -420, 10, 10, 0, 0, false, true, flags.FLAG_OCCLUDE)\n        blockerDrawer:addTimedCenteredRect(timeout, 540, drawY, -420, 10, 10, 0, 0, false, true, flags.FLAG_OCCLUDE)\n        blockerDrawer:addTimedCenteredRect(timeout, 530, drawY, -410, 10, 10, 0, 0, false, true, flags.FLAG_OCCLUDE)\n        blockerDrawer:addTimedCenteredRect(timeout, 530, drawY, -430, 10, 10, 0, 0, false, true, flags.FLAG_OCCLUDE)\n\n        blockerDrawer:addTimedCenteredRect(timeout, 510, drawY, -430, 10, 10, 0, 0, false, true, flags.FLAG_OCCLUDE)\n        blockerDrawer:addTimedCenteredRect(timeout, 500, drawY, -430, 10, 10, 0, 0, false, true, flags.FLAG_OCCLUDE)\n        blockerDrawer:addTimedCenteredRect(timeout, 520, drawY, -430, 10, 10, 0, 0, false, true, flags.FLAG_OCCLUDE)\n        blockerDrawer:addTimedCenteredRect(timeout, 510, drawY, -420, 10, 10, 0, 0, false, true, flags.FLAG_OCCLUDE)\n        blockerDrawer:addTimedCenteredRect(timeout, 510, drawY, -440, 10, 10, 0, 0, false, true, flags.FLAG_OCCLUDE)\n    end\nelse\n    -- Keep the transparent-to-solid red gradient on the DD3 crosses.\n    local redDrawer = TensorCore.getCachedFlatDrawer(\n        0x000000FF,\n        nil,\n        0xFF0000FF,\n        nil,\n        0,\n        0,\n        flags.FLAG_WARP_TERRAIN\n    )\n\n    redDrawer:addTimedCross(\n        timeout,\n        eventArgs.x,\n        drawY,\n        eventArgs.z,\n        15,\n        10,\n        eventArgs.heading,\n        delay,\n        false,\n        true,\n        flags.FLAG_WARP_TERRAIN\n    )\n\n    -- Build the arena floor mask once from the sentinel marker. The base\n    -- covers the 20-by-40 rectangle and six extended cubbies; blocker crosses\n    -- cut out the exact areas occupied by the delayed red danger crosses.\n    if marker == 4194307 and math.abs(x - 520) < 0.5 and math.abs(z + 440) < 0.5 then\n        local channel = 31\n        local baseDrawer = TensorCore.getStaticFlatDrawer(\n            0x6000FF00,\n            1.5,\n            channel,\n            flags.FLAG_OCCLUSION_BASE\n        )\n        local blockerDrawer = TensorCore.getStaticFlatDrawer(\n            0,\n            0,\n            channel,\n            flags.FLAG_OCCLUDE\n        )\n\n        baseDrawer:addTimedCenteredRect(12438, 520, drawY, -420, 40, 20, 0, 0, false, true, flags.FLAG_OCCLUSION_BASE)\n        baseDrawer:addTimedCenteredRect(12438, 507.5, drawY, -412.5, 5, 5, 0, 0, false, true, flags.FLAG_OCCLUSION_BASE)\n        baseDrawer:addTimedCenteredRect(12438, 507.5, drawY, -422.5, 5, 5, 0, 0, false, true, flags.FLAG_OCCLUSION_BASE)\n        baseDrawer:addTimedCenteredRect(12438, 532.5, drawY, -417.5, 5, 5, 0, 0, false, true, flags.FLAG_OCCLUSION_BASE)\n        baseDrawer:addTimedCenteredRect(12438, 532.5, drawY, -427.5, 5, 5, 0, 0, false, true, flags.FLAG_OCCLUSION_BASE)\n        baseDrawer:addTimedCenteredRect(12438, 519.75, drawY, -397.875, 4.25, 5, 0, 0, false, true, flags.FLAG_OCCLUSION_BASE)\n        baseDrawer:addTimedCenteredRect(12438, 519.75, drawY, -442.125, 4.25, 5, 0, 0, false, true, flags.FLAG_OCCLUSION_BASE)\n\n        blockerDrawer:addTimedCross(12438, 510, drawY, -400, 15, 10, 1.571, 0, false, true, flags.FLAG_OCCLUDE)\n        blockerDrawer:addTimedCross(12438, 530, drawY, -420, 15, 10, -1.571, 0, false, true, flags.FLAG_OCCLUDE)\n        blockerDrawer:addTimedCross(12438, 510, drawY, -420, 15, 10, 3.142, 0, false, true, flags.FLAG_OCCLUDE)\n        blockerDrawer:addTimedCross(12438, 520, drawY, -440, 15, 10, -1.571, 0, false, true, flags.FLAG_OCCLUDE)\n    end\nend\n\nself.used = true",
+						actionLua = "local flags = Argus2.RenderFlags\nlocal redDrawer = TensorCore.getCachedFlatDrawer(\n    0x000000FF,\n    nil,\n    0xFF0000FF,\n    nil,\n    0,\n    0,\n    flags.FLAG_WARP_TERRAIN\n)\nredDrawer:addTimedCenteredRect(4000, eventArgs.x, eventArgs.y, eventArgs.z, 5, 5, eventArgs.heading, 7500, false, false, flags.FLAG_WARP_TERRAIN)\nredDrawer:addTimedCircle(5797, eventArgs.x, eventArgs.y, eventArgs.z, 12, 12500, false, false, flags.FLAG_WARP_TERRAIN)\n\nlocal x, z, marker = eventArgs.x, eventArgs.z, eventArgs.a5\nlocal channel = 31\nlocal drawY = eventArgs.y + 0.2\nlocal delay, timeout = 12500, 6297\nlocal blockerDrawer = TensorCore.getStaticFlatDrawer(0, 0, channel, flags.FLAG_OCCLUDE)\n\n-- Cut the live 5x5 Key ID 2015453 tile out of the DD3 Life Claim mask\n-- during the mask's 7938 ms delay and 4500 ms duration.\nblockerDrawer:addTimedCenteredRect(4500, x, drawY, z, 5, 5, eventArgs.heading, 7938, false, true, flags.FLAG_OCCLUDE)\n\n-- Every red circle follows its key spawn position, so cut it from the green mask there.\nblockerDrawer:addTimedCircle(timeout, x, drawY, z, 12, delay, false, true, flags.FLAG_OCCLUDE)\n\n-- Use the stable marker ID to draw one arena base, independent of its random position.\nif marker == 4456451 then\n    local baseDrawer = TensorCore.getCachedFlatDrawer(\n        0x0000FF00,\n        nil,\n        0xFF00FF00,\n        nil,\n        1.5,\n        channel,\n        flags.FLAG_OCCLUSION_BASE\n    )\n    baseDrawer:addTimedCenteredRect(timeout, 520, drawY, -420, 40, 20, 0, delay, false, true, flags.FLAG_OCCLUSION_BASE)\n    baseDrawer:addTimedCenteredRect(timeout, 507.5, drawY, -412.5, 5, 5, 0, delay, false, true, flags.FLAG_OCCLUSION_BASE)\n    baseDrawer:addTimedCenteredRect(timeout, 507.5, drawY, -422.5, 5, 5, 0, delay, false, true, flags.FLAG_OCCLUSION_BASE)\n    baseDrawer:addTimedCenteredRect(timeout, 532.5, drawY, -417.5, 5, 5, 0, delay, false, true, flags.FLAG_OCCLUSION_BASE)\n    baseDrawer:addTimedCenteredRect(timeout, 532.5, drawY, -427.5, 5, 5, 0, delay, false, true, flags.FLAG_OCCLUSION_BASE)\n    baseDrawer:addTimedCenteredRect(timeout, 519.75, drawY, -397.875, 4.25, 5, 0, delay, false, true, flags.FLAG_OCCLUSION_BASE)\n    baseDrawer:addTimedCenteredRect(timeout, 519.75, drawY, -442.125, 4.25, 5, 0, delay, false, true, flags.FLAG_OCCLUSION_BASE)\nend\n\nself.used = true",
 						conditions = 
 						{
+							
+							{
+								"4bffb473-428c-821f-b6ce-5f9b21cb3b70",
+								true,
+							},
+							
+							{
+								"f5b4f3d0-20c5-b259-8e11-6d60c5489725",
+								true,
+							},
+							
+							{
+								"0f5de426-4d84-a2f1-aa40-0b5e2364feff",
+								true,
+							},
+							
+							{
+								"584582b6-a56a-6ded-a85c-e3954da06f1c",
+								true,
+							},
+						},
+						name = "Draw Safe Area + Danger Circles",
+						uuid = "580f448c-c3bf-2ebd-aef0-693def539975",
+						version = 2.1,
+					},
+				},
+			},
+			conditions = 
+			{
+				
+				{
+					data = 
+					{
+						category = "Self",
+						conditionType = 8,
+						dequeueIfLuaFalse = true,
+						localMapIDList = 
+						{
+							1339,
+							1340,
+							1341,
+							1342,
+							1343,
+						},
+						localmapid = 1343,
+						name = "Board 5",
+						uuid = "4bffb473-428c-821f-b6ce-5f9b21cb3b70",
+						version = 3,
+					},
+				},
+				
+				{
+					data = 
+					{
+						category = "Filter",
+						conditionType = 2,
+						contentid = 14693,
+						filterTargetType = "ContentID",
+						name = "Lauda the Spellcleaver",
+						partyTargetContentID = 14693,
+						uuid = "f5b4f3d0-20c5-b259-8e11-6d60c5489725",
+						version = 3,
+					},
+				},
+				
+				{
+					data = 
+					{
+						category = "Event",
+						comparator = 3,
+						dequeueIfLuaFalse = true,
+						eventArgType = 5,
+						eventIntValue = 2015453,
+						name = "Fetters Key",
+						uuid = "0f5de426-4d84-a2f1-aa40-0b5e2364feff",
+						version = 3,
+					},
+				},
+				
+				{
+					data = 
+					{
+						category = "Lua",
+						conditionLua = "return (TensorReactions_CurrentCombatTimer >= 274 and TensorReactions_CurrentCombatTimer <= 300) or (TensorReactions_CurrentCombatTimer >= 360 and TensorReactions_CurrentCombatTimer <= 380) or (TensorReactions_CurrentCombatTimer >= 400 and TensorReactions_CurrentCombatTimer <= 420)",
+						dequeueIfLuaFalse = true,
+						name = "Current Timer > 274s",
+						uuid = "584582b6-a56a-6ded-a85c-e3954da06f1c",
+						version = 3,
+					},
+				},
+			},
+			displayPath = "Draws/Deadly Demesne",
+			eventType = 29,
+			name = "Deadly Demesne - Fetters (Group)",
+			uuid = "6c4dbc3d-8a3d-b1d8-a586-c6fca0b84d7e",
+			version = 2,
+		},
+	},
+
+{
+		data = 
+		{
+			actions = 
+			{
+				
+				{
+					data = 
+					{
+						aType = "Lua",
+						actionLua = "local flags = Argus2.RenderFlags\nlocal x, z = eventArgs.x, eventArgs.z\n-- The linked Key ID condition identifies the live DD2 tile effects; their positions can vary.\nlocal delay, timeout = 4000, 8547\nlocal drawY = eventArgs.y + 0.2\n\n-- 15% opaque red at draw start, reaching solid red at the end.\n    local redDrawer = TensorCore.getCachedFlatDrawer(\n        0x000000FF,\n        0x330000FF,\n        0xFF0000FF,\n        nil,\n        0,\n        0,\n        flags.FLAG_WARP_TERRAIN\n    )\n\n    -- Early 10x10 tile from Key ID 2015428, using the same red gradient.\n    redDrawer:addTimedCenteredRect(4000, x, drawY, z, 10, 10, 0, 0, false, true, flags.FLAG_WARP_TERRAIN)\n    redDrawer:addTimedCenteredRect(timeout, x, drawY, z, 10, 10, 0, delay, false, true, flags.FLAG_WARP_TERRAIN)\n    redDrawer:addTimedCenteredRect(timeout, x - 10, drawY, z, 10, 10, 0, delay, false, true, flags.FLAG_WARP_TERRAIN)\n    redDrawer:addTimedCenteredRect(timeout, x + 10, drawY, z, 10, 10, 0, delay, false, true, flags.FLAG_WARP_TERRAIN)\n    redDrawer:addTimedCenteredRect(timeout, x, drawY, z - 10, 10, 10, 0, delay, false, true, flags.FLAG_WARP_TERRAIN)\n    redDrawer:addTimedCenteredRect(timeout, x, drawY, z + 10, 10, 10, 0, delay, false, true, flags.FLAG_WARP_TERRAIN)\n\n    -- Cut the green mask using this event's live red-cross position.\n    local channel = 31\n    local blockerDrawer = TensorCore.getStaticFlatDrawer(\n        0,\n        0,\n        channel,\n        flags.FLAG_OCCLUDE\n    )\n    blockerDrawer:addTimedCenteredRect(timeout, x, drawY, z, 10, 10, 0, delay, false, true, flags.FLAG_OCCLUDE)\n    blockerDrawer:addTimedCenteredRect(timeout, x - 10, drawY, z, 10, 10, 0, delay, false, true, flags.FLAG_OCCLUDE)\n    blockerDrawer:addTimedCenteredRect(timeout, x + 10, drawY, z, 10, 10, 0, delay, false, true, flags.FLAG_OCCLUDE)\n    blockerDrawer:addTimedCenteredRect(timeout, x, drawY, z - 10, 10, 10, 0, delay, false, true, flags.FLAG_OCCLUDE)\n    blockerDrawer:addTimedCenteredRect(timeout, x, drawY, z + 10, 10, 10, 0, delay, false, true, flags.FLAG_OCCLUDE)\n\n    -- Draw the arena base once per Life Claim window, independent of random tile marker values.\n    local timer = TensorReactions_CurrentCombatTimer\n    local phaseKey = timer < 250 and \"220-240\" or \"300-330\"\n    data.DD2LifeClaimMask = data.DD2LifeClaimMask or {}\n    local drawState = data.DD2LifeClaimMask\n    if not drawState[phaseKey] then\n        local baseDrawer = TensorCore.getCachedFlatDrawer(\n            0x0000FF00,\n            0x3300FF00,\n            0xFF00FF00,\n            nil,\n            1.5,\n            channel,\n            flags.FLAG_OCCLUSION_BASE\n        )\n        baseDrawer:addTimedCenteredRect(timeout, 520, drawY, -420, 40, 20, 0, delay, false, true, flags.FLAG_OCCLUSION_BASE)\n        baseDrawer:addTimedCenteredRect(timeout, 507.5, drawY, -412.5, 5, 5, 0, delay, false, true, flags.FLAG_OCCLUSION_BASE)\n        baseDrawer:addTimedCenteredRect(timeout, 507.5, drawY, -422.5, 5, 5, 0, delay, false, true, flags.FLAG_OCCLUSION_BASE)\n        baseDrawer:addTimedCenteredRect(timeout, 532.5, drawY, -417.5, 5, 5, 0, delay, false, true, flags.FLAG_OCCLUSION_BASE)\n        baseDrawer:addTimedCenteredRect(timeout, 532.5, drawY, -427.5, 5, 5, 0, delay, false, true, flags.FLAG_OCCLUSION_BASE)\n        baseDrawer:addTimedCenteredRect(timeout, 519.75, drawY, -397.875, 4.25, 5, 0, delay, false, true, flags.FLAG_OCCLUSION_BASE)\n        baseDrawer:addTimedCenteredRect(timeout, 519.75, drawY, -442.125, 4.25, 5, 0, delay, false, true, flags.FLAG_OCCLUSION_BASE)\n        drawState[phaseKey] = true\n    end\n\nself.used = true",
+						conditions = 
+						{
+							
+							{
+								"1979df75-5e15-3844-876a-81f387a019cb",
+								true,
+							},
+							
+							{
+								"8f623e6d-51ad-767f-8cc8-48750ff77e0a",
+								true,
+							},
 							
 							{
 								"f7de44aa-c86d-9b34-bd11-740e93f97a7e",
@@ -880,63 +1045,55 @@ local tbl =
 								"6569723d-1f7f-912a-bd9d-12b7186c02f5",
 								true,
 							},
+							
+							{
+								"ee41a323-c6f0-d5e6-b860-55c82469a2f2",
+								true,
+							},
 						},
-						name = "Draw Safe Floor + Danger Tiles",
+						name = "Draw Safe Area + Danger Tiles",
 						uuid = "b4ac05a0-91aa-2fb1-8861-24a800a74bcc",
-						version = 2.1,
-					},
-				},
-				
-				{
-					data = 
-					{
-						aType = "Lua",
-						actionLua = "local flags = Argus2.RenderFlags\nlocal x, z = eventArgs.x, eventArgs.z\nlocal drawY = eventArgs.y + 0.2\nlocal timeout = 18422\n\n-- Fade each 5-by-5 danger tile from transparent red to solid red.\nlocal redDrawer = TensorCore.getCachedFlatDrawer(\n    0x000000FF,\n    nil,\n    0xFF0000FF,\n    nil,\n    0,\n    0,\n    flags.FLAG_WARP_TERRAIN\n)\nredDrawer:addTimedCenteredRect(\n    timeout, x, drawY, z, 5, 5, 0, 0, false, true, flags.FLAG_WARP_TERRAIN\n)\n\n-- Cut the same tile out of the DD3 green floor mask.\nlocal blockerDrawer = TensorCore.getStaticFlatDrawer(\n    0,\n    0,\n    31,\n    flags.FLAG_OCCLUDE\n)\nblockerDrawer:addTimedCenteredRect(\n    timeout, x, drawY, z, 5, 5, 0, 0, false, true, flags.FLAG_OCCLUDE\n)\n\nself.used = true",
-						conditions = 
-						{
-							
-							{
-								"6f530a18-d6d8-00b9-9b3c-4e0640d2a7ce",
-								true,
-							},
-							
-							{
-								"9347b2df-c263-76f4-8010-5c3135583f86",
-								true,
-							},
-						},
-						name = "Red 5x5 Tiles",
-						uuid = "9bc31e54-6fa3-0261-8baf-9f14fdc0dce8",
-						version = 2.1,
-					},
-				},
-				
-				{
-					data = 
-					{
-						aType = "Lua",
-						actionLua = "local flags = Argus2.RenderFlags\nlocal x, z = eventArgs.x, eventArgs.z\nlocal drawY = eventArgs.y + 0.2\nlocal timeout = 18422\n\n-- Fade each 5-by-5 danger tile from transparent red to solid red.\nlocal redDrawer = TensorCore.getCachedFlatDrawer(\n    0x000000FF,\n    nil,\n    0xFF0000FF,\n    nil,\n    0,\n    0,\n    flags.FLAG_WARP_TERRAIN\n)\nredDrawer:addTimedCenteredRect(\n    timeout, x, drawY, z, 5, 5, 0, 0, false, true, flags.FLAG_WARP_TERRAIN\n)\n\n-- Cut the same tile out of the DD3 green floor mask.\nlocal blockerDrawer = TensorCore.getStaticFlatDrawer(\n    0,\n    0,\n    31,\n    flags.FLAG_OCCLUDE\n)\nblockerDrawer:addTimedCenteredRect(\n    timeout, x, drawY, z, 5, 5, 0, 0, false, true, flags.FLAG_OCCLUDE\n)\n\nself.used = true",
-						conditions = 
-						{
-							
-							{
-								"6f530a18-d6d8-00b9-9b3c-4e0640d2a7ce",
-								true,
-							},
-							
-							{
-								"d24ad7d9-cda8-fe6c-9f18-c8aaefee295f",
-								true,
-							},
-						},
-						name = "Red 5x5 Tiles",
-						uuid = "a42fbdcf-65cc-9c4a-8670-6d4f77030087",
 						version = 2.1,
 					},
 				},
 			},
 			conditions = 
 			{
+				
+				{
+					data = 
+					{
+						category = "Self",
+						conditionType = 8,
+						dequeueIfLuaFalse = true,
+						localMapIDList = 
+						{
+							1339,
+							1340,
+							1341,
+							1342,
+							1343,
+						},
+						localmapid = 1343,
+						name = "Board 5",
+						uuid = "1979df75-5e15-3844-876a-81f387a019cb",
+						version = 3,
+					},
+				},
+				
+				{
+					data = 
+					{
+						category = "Filter",
+						conditionType = 2,
+						contentid = 14693,
+						filterTargetType = "ContentID",
+						name = "Lauda the Spellcleaver",
+						partyTargetContentID = 14693,
+						uuid = "8f623e6d-51ad-767f-8cc8-48750ff77e0a",
+						version = 3,
+					},
+				},
 				
 				{
 					data = 
@@ -968,50 +1125,23 @@ local tbl =
 				{
 					data = 
 					{
-						category = "Event",
-						comparator = 3,
-						dequeueIfLuaFalse = true,
-						eventArgType = 5,
-						eventIntValue = 2015453,
-						name = "Key 2015453",
-						uuid = "6f530a18-d6d8-00b9-9b3c-4e0640d2a7ce",
-						version = 3,
-					},
-				},
-				
-				{
-					data = 
-					{
 						category = "Lua",
-						conditionLua = "return TensorReactions_CurrentCombatTimer >= 274 and TensorReactions_CurrentCombatTimer <= 300",
-						dequeueIfLuaFalse = true,
-						name = "274-300s",
-						uuid = "9347b2df-c263-76f4-8010-5c3135583f86",
-						version = 3,
-					},
-				},
-				
-				{
-					data = 
-					{
-						category = "Lua",
-						conditionLua = "return TensorReactions_CurrentCombatTimer >= 360 and TensorReactions_CurrentCombatTimer <= 380",
-						dequeueIfLuaFalse = true,
-						name = "360-380s",
-						uuid = "d24ad7d9-cda8-fe6c-9f18-c8aaefee295f",
+						conditionLua = "local timer = TensorReactions_CurrentCombatTimer\nreturn (timer >= 220 and timer <= 240)\n    or (timer >= 300 and timer <= 330)",
+						name = "220-240s, 300-330s",
+						uuid = "ee41a323-c6f0-d5e6-b860-55c82469a2f2",
 						version = 3,
 					},
 				},
 			},
 			displayPath = "Draws/Deadly Demesne",
 			eventType = 29,
-			name = "Deadly Demesne 2 & 3 - Life Claim",
-			uuid = "eed7210d-6930-ebbf-a02e-0df7743e9edf",
+			name = "Deadly Demesne - Life Claim (Solo)",
+			uuid = "c0f7fde1-0e3b-8807-9a07-2d272af11dca",
 			version = 2,
 		},
 	},
-	
-	{
+
+{
 		data = 
 		{
 			actions = 
@@ -1021,62 +1151,77 @@ local tbl =
 					data = 
 					{
 						aType = "Lua",
-						actionLua = "local flags = Argus2.RenderFlags\nlocal drawY = 0.2\nlocal timeout = 3026\nlocal delay = 2724\nlocal channel = 31\n\nlocal baseDrawer = TensorCore.getStaticFlatDrawer(\n    0x6000FF00,\n    1.5,\n    channel,\n    flags.FLAG_OCCLUSION_BASE\n)\nlocal blockerDrawer = TensorCore.getStaticFlatDrawer(\n    0,\n    0,\n    channel,\n    flags.FLAG_OCCLUDE\n)\n\n-- Main 20-by-40 arena rectangle and its six extended cubbies.\nbaseDrawer:addTimedCenteredRect(timeout, 520, drawY, -420, 40, 20, 0, delay, false, true, flags.FLAG_OCCLUSION_BASE)\nbaseDrawer:addTimedCenteredRect(timeout, 507.5, drawY, -412.5, 5, 5, 0, delay, false, true, flags.FLAG_OCCLUSION_BASE)\nbaseDrawer:addTimedCenteredRect(timeout, 507.5, drawY, -422.5, 5, 5, 0, delay, false, true, flags.FLAG_OCCLUSION_BASE)\nbaseDrawer:addTimedCenteredRect(timeout, 532.5, drawY, -417.5, 5, 5, 0, delay, false, true, flags.FLAG_OCCLUSION_BASE)\nbaseDrawer:addTimedCenteredRect(timeout, 532.5, drawY, -427.5, 5, 5, 0, delay, false, true, flags.FLAG_OCCLUSION_BASE)\nbaseDrawer:addTimedCenteredRect(timeout, 519.75, drawY, -397.875, 4.25, 5, 0, delay, false, true, flags.FLAG_OCCLUSION_BASE)\nbaseDrawer:addTimedCenteredRect(timeout, 519.75, drawY, -442.125, 4.25, 5, 0, delay, false, true, flags.FLAG_OCCLUSION_BASE)\n\n-- Remove the four radius-12 danger circles that resolve after this channel.\nblockerDrawer:addTimedCircle(timeout, 522.5, drawY, -410, 12, delay, false, true, flags.FLAG_OCCLUDE)\nblockerDrawer:addTimedCircle(timeout, 520, drawY, -420, 12, delay, false, true, flags.FLAG_OCCLUDE)\nblockerDrawer:addTimedCircle(timeout, 527.5, drawY, -430, 12, delay, false, true, flags.FLAG_OCCLUDE)\nblockerDrawer:addTimedCircle(timeout, 512.5, drawY, -430, 12, delay, false, true, flags.FLAG_OCCLUDE)\n\nself.used = true",
+						actionLua = "local flags = Argus2.RenderFlags\nlocal marker = eventArgs.a5\n\n-- Restrict this Key ID reaction to the DD3 time window, without position checks.\nlocal currentTimer = TensorReactions_CurrentCombatTimer\nlocal inDD3Window =\n    (currentTimer >= 270 and currentTimer <= 300)\n    or (currentTimer >= 360 and currentTimer <= 380)\n    or (currentTimer >= 400 and currentTimer <= 420)\n\nif not inDD3Window then\n    self.used = true\n    return\nend\n\nlocal delay, timeout = 7938, 4500\nlocal drawY = eventArgs.y + 0.2\n\n-- Dynamic early 10x10 tile, matching DD2's delay, duration, color, and midpoint fade.\nlocal dynamicRedDrawer = TensorCore.getCachedFlatDrawer(\n    0x000000FF,\n    0x330000FF,\n    0xFF0000FF,\n    nil,\n    0,\n    0,\n    flags.FLAG_RENDER_OVERLAY\n)\ndynamicRedDrawer:addTimedCenteredRect(4000, eventArgs.x, drawY, eventArgs.z, 10, 10, 0, 0, false, true, flags.FLAG_RENDER_OVERLAY)\n\n-- Draw a red cross at each live Key ID position.\nlocal redDrawer = TensorCore.getCachedFlatDrawer(\n    0x000000FF,\n    nil,\n    0xFF0000FF,\n    nil,\n    0,\n    0,\n    flags.FLAG_RENDER_OVERLAY\n)\nredDrawer:addTimedCross(\n    timeout,\n    eventArgs.x,\n    drawY,\n    eventArgs.z,\n    15,\n    10,\n    eventArgs.heading,\n    delay,\n    false,\n    true,\n    flags.FLAG_RENDER_OVERLAY\n)\n\nlocal channel = 31\nlocal blockerDrawer = TensorCore.getStaticFlatDrawer(\n    0,\n    0,\n    channel,\n    flags.FLAG_OCCLUDE\n)\n\n-- Cut out this event's live cross position from the safe floor mask.\nblockerDrawer:addTimedCross(\n    12438,\n    eventArgs.x,\n    drawY,\n    eventArgs.z,\n    15,\n    10,\n    eventArgs.heading,\n    0,\n    false,\n    true,\n    flags.FLAG_OCCLUDE\n)\n\n-- Marker identity selects one floor draw; its world position is not assumed.\nif marker == 4194307 then\n    local baseDrawer = TensorCore.getCachedFlatDrawer(\n        0x0000FF00,\n        nil,\n        0xFF00FF00,\n        nil,\n        1.5,\n        channel,\n        flags.FLAG_OCCLUSION_BASE\n    )\n\n    baseDrawer:addTimedCenteredRect(4500, 520, drawY, -420, 40, 20, 0, 7938, false, true, flags.FLAG_OCCLUSION_BASE)\n    baseDrawer:addTimedCenteredRect(4500, 507.5, drawY, -412.5, 5, 5, 0, 7938, false, true, flags.FLAG_OCCLUSION_BASE)\n    baseDrawer:addTimedCenteredRect(4500, 507.5, drawY, -422.5, 5, 5, 0, 7938, false, true, flags.FLAG_OCCLUSION_BASE)\n    baseDrawer:addTimedCenteredRect(4500, 532.5, drawY, -417.5, 5, 5, 0, 7938, false, true, flags.FLAG_OCCLUSION_BASE)\n    baseDrawer:addTimedCenteredRect(4500, 532.5, drawY, -427.5, 5, 5, 0, 7938, false, true, flags.FLAG_OCCLUSION_BASE)\n    baseDrawer:addTimedCenteredRect(4500, 519.75, drawY, -397.875, 4.25, 5, 0, 7938, false, true, flags.FLAG_OCCLUSION_BASE)\n    baseDrawer:addTimedCenteredRect(4500, 519.75, drawY, -442.125, 4.25, 5, 0, 7938, false, true, flags.FLAG_OCCLUSION_BASE)\nend\n\nself.used = true",
 						conditions = 
 						{
 							
 							{
-								"983aa6e3-fdee-2265-8064-cbc66c609021",
+								"26e886af-db2e-3432-9bdb-480ec6a02e9b",
 								true,
 							},
 							
 							{
-								"479fb4dd-b0df-3cf7-ac7f-ea7f6a28ed95",
+								"0c541de2-b10f-db69-8506-1e672b5965d9",
 								true,
 							},
 							
 							{
-								"b7f0d5db-8009-13b0-aa82-179494e36eec",
+								"4d9c460e-bd82-3030-95ea-86f6a4bb0d5a",
+								true,
+							},
+							
+							{
+								"8efe3e44-78c9-f265-83cc-66725db6ec3b",
 								true,
 							},
 						},
-						name = "Draw Safe Floor After Molten Metal (1)",
-						uuid = "74290468-049d-1940-92e3-b49db2a527e5",
-						version = 2.1,
-					},
-				},
-				
-				{
-					data = 
-					{
-						aType = "Lua",
-						actionLua = "local flags = Argus2.RenderFlags\nlocal drawY = 0.2\nlocal timeout = 3026\nlocal delay = 2724\nlocal channel = 31\n\nlocal baseDrawer = TensorCore.getStaticFlatDrawer(\n    0x6000FF00,\n    1.5,\n    channel,\n    flags.FLAG_OCCLUSION_BASE\n)\nlocal blockerDrawer = TensorCore.getStaticFlatDrawer(\n    0,\n    0,\n    channel,\n    flags.FLAG_OCCLUDE\n)\n\n-- Main 20-by-40 arena rectangle and its six extended cubbies.\nbaseDrawer:addTimedCenteredRect(timeout, 520, drawY, -420, 40, 20, 0, 0, false, true, flags.FLAG_OCCLUSION_BASE)\nbaseDrawer:addTimedCenteredRect(timeout, 507.5, drawY, -412.5, 5, 5, 0, 0, false, true, flags.FLAG_OCCLUSION_BASE)\nbaseDrawer:addTimedCenteredRect(timeout, 507.5, drawY, -422.5, 5, 5, 0, 0, false, true, flags.FLAG_OCCLUSION_BASE)\nbaseDrawer:addTimedCenteredRect(timeout, 532.5, drawY, -417.5, 5, 5, 0, 0, false, true, flags.FLAG_OCCLUSION_BASE)\nbaseDrawer:addTimedCenteredRect(timeout, 532.5, drawY, -427.5, 5, 5, 0, 0, false, true, flags.FLAG_OCCLUSION_BASE)\nbaseDrawer:addTimedCenteredRect(timeout, 519.75, drawY, -397.875, 4.25, 5, 0, 0, false, true, flags.FLAG_OCCLUSION_BASE)\nbaseDrawer:addTimedCenteredRect(timeout, 519.75, drawY, -442.125, 4.25, 5, 0, 0, false, true, flags.FLAG_OCCLUSION_BASE)\n\n-- Remove the four radius-12 danger circles that resolve after this channel.\nblockerDrawer:addTimedCircle(timeout, 522.5, drawY, -410, 12, 0, false, true, flags.FLAG_OCCLUDE)\nblockerDrawer:addTimedCircle(timeout, 520, drawY, -420, 12, 0, false, true, flags.FLAG_OCCLUDE)\nblockerDrawer:addTimedCircle(timeout, 527.5, drawY, -430, 12, 0, false, true, flags.FLAG_OCCLUDE)\nblockerDrawer:addTimedCircle(timeout, 512.5, drawY, -430, 12, 0, false, true, flags.FLAG_OCCLUDE)\n\nself.used = true",
-						conditions = 
-						{
-							
-							{
-								"983aa6e3-fdee-2265-8064-cbc66c609021",
-								true,
-							},
-							
-							{
-								"479fb4dd-b0df-3cf7-ac7f-ea7f6a28ed95",
-								true,
-							},
-							
-							{
-								"f69523a2-1ba6-f1e9-bd42-e129e3b2ec9d",
-								true,
-							},
-						},
-						name = "Draw Safe Floor After Molten Metal (2)",
-						uuid = "ad986301-8f6d-6c5a-827e-ab4d56da5870",
+						name = "Draw Safe Area + Danger Tiles",
+						uuid = "e7485124-1ccb-850e-9143-f1a0f7243a97",
 						version = 2.1,
 					},
 				},
 			},
 			conditions = 
 			{
+				
+				{
+					data = 
+					{
+						category = "Self",
+						conditionType = 8,
+						dequeueIfLuaFalse = true,
+						localmapid = 1343,
+						name = "Board 5",
+						uuid = "26e886af-db2e-3432-9bdb-480ec6a02e9b",
+						version = 3,
+					},
+				},
+				
+				{
+					data = 
+					{
+						category = "Filter",
+						filterTargetType = "ContentID",
+						name = "Lauda the Spellcleaver",
+						partyTargetContentID = 14693,
+						uuid = "0c541de2-b10f-db69-8506-1e672b5965d9",
+						version = 3,
+					},
+				},
+				
+				{
+					data = 
+					{
+						category = "Event",
+						comparator = 3,
+						dequeueIfLuaFalse = true,
+						eventArgType = 5,
+						eventIntValue = 2015428,
+						name = "Tile Key",
+						uuid = "4d9c460e-bd82-3030-95ea-86f6a4bb0d5a",
+						version = 3,
+					},
+				},
 				
 				{
 					data = 
@@ -1084,125 +1229,22 @@ local tbl =
 						category = "Event",
 						dequeueIfLuaFalse = true,
 						eventArgOptionType = 2,
-						eventEntityContentID = 14693,
-						name = "Lauda 14693",
-						uuid = "983aa6e3-fdee-2265-8064-cbc66c609021",
-						version = 3,
-					},
-				},
-				
-				{
-					data = 
-					{
-						category = "Event",
-						dequeueIfLuaFalse = true,
-						eventArgType = 2,
-						eventSpellID = 49465,
-						name = "Molten Metal 49465",
-						uuid = "479fb4dd-b0df-3cf7-ac7f-ea7f6a28ed95",
-						version = 3,
-					},
-				},
-				
-				{
-					data = 
-					{
-						category = "Lua",
-						conditionLua = "return TensorReactions_CurrentCombatTimer >= 274 and TensorReactions_CurrentCombatTimer <= 292",
-						dequeueIfLuaFalse = true,
-						name = "Deadly Demesne 274-292s",
-						uuid = "b7f0d5db-8009-13b0-aa82-179494e36eec",
-						version = 3,
-					},
-				},
-				
-				{
-					data = 
-					{
-						category = "Lua",
-						conditionLua = "return TensorReactions_CurrentCombatTimer >= 360 and TensorReactions_CurrentCombatTimer <= 380",
-						dequeueIfLuaFalse = true,
-						name = "Deadly Demesne 360-380s",
-						uuid = "f69523a2-1ba6-f1e9-bd42-e129e3b2ec9d",
+						eventEntityContentID = 2015428,
+						name = "Tile Entity",
+						uuid = "8efe3e44-78c9-f265-83cc-66725db6ec3b",
 						version = 3,
 					},
 				},
 			},
 			displayPath = "Draws/Deadly Demesne",
-			eventType = 2,
-			name = "Deadly Demesne 3 - Fetters",
-			uuid = "3a235280-9450-6491-98ef-c64cd5a4b679",
+			eventType = 29,
+			name = "Deadly Demesne - Life Claim (Group)",
+			uuid = "89772b21-1b78-9667-ab1a-bb7e2951fec1",
 			version = 2,
 		},
 	},
-	
-	{
-		data = 
-		{
-			actions = 
-			{
-				
-				{
-					data = 
-					{
-						aType = "Lua",
-						actionLua = "local timeout = 3000\n-- U32Color is packed as AABBGGRR: transparent red to opaque red.\nlocal drawer = TensorCore.getCachedFlatDrawer(\n    0x000000FF,\n    nil,\n    0xFF0000FF,\n    nil,\n    0,\n    0,\n    Argus2.RenderFlags.FLAG_WARP_TERRAIN\n)\n\ndrawer:addTimedCircle(timeout, eventArgs.x, eventArgs.y, eventArgs.z, eventArgs.aoeLength, 0, false, true)\nself.used = true",
-						conditions = 
-						{
-							
-							{
-								"809b297b-a5f0-b3b8-aa7d-8b7c8785bb7d",
-								true,
-							},
-							
-							{
-								"53dc3003-2180-c001-822b-520fab9dfd18",
-								true,
-							},
-						},
-						name = "Draw Danger Circles",
-						uuid = "ca36dfce-852f-b6f4-9cd5-531b4aca5e98",
-						version = 2.1,
-					},
-				},
-			},
-			conditions = 
-			{
-				
-				{
-					data = 
-					{
-						category = "Lua",
-						conditionLua = "return eventArgs.aoeID == 49460 and eventArgs.contentID == 14693",
-						dequeueIfLuaFalse = true,
-						name = "Lauda AOE",
-						uuid = "809b297b-a5f0-b3b8-aa7d-8b7c8785bb7d",
-						version = 3,
-					},
-				},
-				
-				{
-					data = 
-					{
-						category = "Lua",
-						conditionLua = "return TensorReactions_CurrentCombatTimer >= 275",
-						name = "Current Timer > 275s",
-						uuid = "53dc3003-2180-c001-822b-520fab9dfd18",
-						version = 3,
-					},
-				},
-			},
-			displayPath = "Draws/Deadly Demesne",
-			eventType = 18,
-			name = "Deadly Demesne 3 - Cage of Molten Metal",
-			uuid = "b4dc7b65-9086-c98e-9091-c8594a99961b",
-			version = 2,
-		},
-	},
-	
 
-	
-	{
+{
 		data = 
 		{
 			displayPath = "Draws",
@@ -1211,8 +1253,8 @@ local tbl =
 		},
 		objectType = "folder",
 	},
-	
-	{
+
+{
 		data = 
 		{
 			actions = 
@@ -1294,8 +1336,8 @@ local tbl =
 		},
 		inheritedIndex = 20,
 	},
-	
-	{
+
+{
 		data = 
 		{
 			actions = 
@@ -1398,8 +1440,8 @@ local tbl =
 		},
 		inheritedIndex = 21,
 	},
-	
-	{
+
+{
 		data = 
 		{
 			actions = 
@@ -1531,8 +1573,8 @@ local tbl =
 		},
 		inheritedIndex = 22,
 	},
-	
-	{
+
+{
 		data = 
 		{
 			actions = 
@@ -1622,8 +1664,8 @@ local tbl =
 		},
 		inheritedIndex = 23,
 	},
-	
-	{
+
+{
 		data = 
 		{
 			displayPath = "Draws",
@@ -1632,8 +1674,8 @@ local tbl =
 		},
 		objectType = "folder",
 	},
-	
-	{
+
+{
 		data = 
 		{
 			actions = 
@@ -1723,8 +1765,8 @@ local tbl =
 			version = 2,
 		},
 	},
-	
-	{
+
+{
 		data = 
 		{
 			actions = 
@@ -1790,8 +1832,8 @@ local tbl =
 			version = 2,
 		},
 	},
-	
-	{
+
+{
 		data = 
 		{
 			actions = 
@@ -1858,8 +1900,8 @@ local tbl =
 			version = 2,
 		},
 	},
-	
-	{
+
+{
 		data = 
 		{
 			displayPath = "Draws",
@@ -1868,8 +1910,8 @@ local tbl =
 		},
 		objectType = "folder",
 	},
-	
-	{
+
+{
 		data = 
 		{
 			actions = 
@@ -1958,8 +2000,8 @@ local tbl =
 			version = 2,
 		},
 	},
-	
-	{
+
+{
 		data = 
 		{
 			actions = 
@@ -2008,9 +2050,8 @@ local tbl =
 			version = 2,
 		},
 	},
-	
 
-	{
+{
 		data = 
 		{
 			displayPath = "Draws",
@@ -2019,8 +2060,8 @@ local tbl =
 		},
 		objectType = "folder",
 	},
-	
-	{
+
+{
 		data = 
 		{
 			actions = 
@@ -2092,8 +2133,8 @@ local tbl =
 			version = 2,
 		},
 	},
-	
-	{
+
+{
 		data = 
 		{
 			actions = 
@@ -2223,8 +2264,8 @@ local tbl =
 			version = 2,
 		},
 	},
-	
-	{
+
+{
 		data = 
 		{
 			displayPath = "Draws",
@@ -2233,8 +2274,8 @@ local tbl =
 		},
 		objectType = "folder",
 	},
-	
-	{
+
+{
 		data = 
 		{
 			actions = 
@@ -2284,7 +2325,7 @@ local tbl =
 		},
 	},
 
-	{
+{
 		data = 
 		{
 			actions = 
@@ -2387,10 +2428,749 @@ local tbl =
 			version = 3,
 		},
 	},
-	
 
-	
-	{
+{
+		data = 
+		{
+			actions = 
+			{
+				
+				{
+					data = 
+					{
+						aType = "Lua",
+						actionLua = "data.UFfwd = true\ndata.UFbwd = false\nself.used = true",
+						alertScale = 2,
+						alertTTS = true,
+						alertText = "Front",
+						alertVolume = 100,
+						conditions = 
+						{
+							
+							{
+								"e3d44ca7-8682-a0f8-852d-741e89d3f111",
+								true,
+							},
+							
+							{
+								"5fc1ae2d-07d4-d042-8530-84276b0c88ee",
+								true,
+							},
+							
+							{
+								"7b2ee109-afda-fd7f-a5a7-31500db7aefa",
+								true,
+							},
+						},
+						name = "Knock Forward Flag",
+						uuid = "812cc1c0-1cfc-2902-9bed-8f04135560c9",
+						version = 2.1,
+					},
+				},
+				
+				{
+					data = 
+					{
+						aType = "Alert",
+						alertScale = 2,
+						alertTTS = true,
+						alertText = "Knock forward",
+						alertVolume = 100,
+						conditions = 
+						{
+							
+							{
+								"e3d44ca7-8682-a0f8-852d-741e89d3f111",
+								true,
+							},
+							
+							{
+								"5fc1ae2d-07d4-d042-8530-84276b0c88ee",
+								true,
+							},
+							
+							{
+								"7b2ee109-afda-fd7f-a5a7-31500db7aefa",
+								true,
+							},
+						},
+						endIfUsed = true,
+						name = "Knock Forward TTS",
+						uuid = "52c0c226-2ff5-4d05-b0ab-42e186432bee",
+						version = 2.1,
+					},
+				},
+				
+				{
+					data = 
+					{
+						aType = "Lua",
+						actionLua = "data.UFbwd = true\ndata.UFfwd = false\nself.used = true",
+						alertScale = 2,
+						alertTTS = true,
+						alertText = "Back",
+						alertVolume = 100,
+						conditions = 
+						{
+							
+							{
+								"e3d44ca7-8682-a0f8-852d-741e89d3f111",
+								true,
+							},
+							
+							{
+								"e619ef42-302e-9425-ac46-5dd62215291c",
+								true,
+							},
+							
+							{
+								"7b2ee109-afda-fd7f-a5a7-31500db7aefa",
+								true,
+							},
+						},
+						name = "Knock Backward Flag",
+						uuid = "ba7ae1a2-df52-4e6e-95dc-8257a53ae5d9",
+						version = 2.1,
+					},
+				},
+				
+				{
+					data = 
+					{
+						aType = "Alert",
+						alertScale = 2,
+						alertTTS = true,
+						alertText = "Knock backward",
+						alertVolume = 100,
+						conditions = 
+						{
+							
+							{
+								"e3d44ca7-8682-a0f8-852d-741e89d3f111",
+								true,
+							},
+							
+							{
+								"e619ef42-302e-9425-ac46-5dd62215291c",
+								true,
+							},
+							
+							{
+								"7b2ee109-afda-fd7f-a5a7-31500db7aefa",
+								true,
+							},
+						},
+						endIfUsed = true,
+						name = "Knock Backward TTS",
+						uuid = "3b23f856-5db9-12ba-902c-f3ea5514c778",
+						version = 2.1,
+					},
+				},
+			},
+			conditions = 
+			{
+				
+				{
+					data = 
+					{
+						category = "Self",
+						conditionType = 8,
+						localMapIDList = 
+						{
+							1339,
+							1340,
+							1341,
+							1342,
+							1343,
+						},
+						localmapid = 1343,
+						name = "Board 5",
+						uuid = "e3d44ca7-8682-a0f8-852d-741e89d3f111",
+						version = 3,
+					},
+				},
+				
+				{
+					data = 
+					{
+						category = "Lua",
+						conditionLua = "local player = TensorCore.mGetPlayer()\nif not player or not player.pos or not eventArgs.heading or eventArgs.targetID ~= player.id then return false end\n\n-- The dagger faces toward its target; reverse its heading to get the direction from the target to the dagger.\nlocal incomingX = -math.sin(eventArgs.heading)\nlocal incomingZ = -math.cos(eventArgs.heading)\nlocal dot = incomingX * math.sin(player.pos.h) + incomingZ * math.cos(player.pos.h)\nreturn dot < 0",
+						name = "Unseen Force Forward",
+						uuid = "5fc1ae2d-07d4-d042-8530-84276b0c88ee",
+						version = 3,
+					},
+				},
+				
+				{
+					data = 
+					{
+						category = "Lua",
+						conditionLua = "local player = TensorCore.mGetPlayer()\nif not player or not player.pos or not eventArgs.heading or eventArgs.targetID ~= player.id then return false end\n\n-- The dagger faces toward its target; reverse its heading to get the direction from the target to the dagger.\nlocal incomingX = -math.sin(eventArgs.heading)\nlocal incomingZ = -math.cos(eventArgs.heading)\nlocal dot = incomingX * math.sin(player.pos.h) + incomingZ * math.cos(player.pos.h)\nreturn dot >= 0",
+						name = "Unseen Force Backward",
+						uuid = "e619ef42-302e-9425-ac46-5dd62215291c",
+						version = 3,
+					},
+				},
+				
+				{
+					data = 
+					{
+						category = "Event",
+						dequeueIfLuaFalse = true,
+						eventArgType = 2,
+						eventSpellID = 49487,
+						name = "Unseen Force Cast 49487",
+						uuid = "7b2ee109-afda-fd7f-a5a7-31500db7aefa",
+						version = 3,
+					},
+				},
+			},
+			displayPath = "Draws/Lauda the Spellcleaver",
+			eventType = 2,
+			execute = "local e = TensorCore.mGetEntity(ownerID)\nlocal p = Player.pos\nif not e or not e.pos or not p then return nil end\nlocal dx = p.x - e.pos.x\nlocal dz = p.z - e.pos.z\nlocal dot = dx * math.sin(e.pos.h) + dz * math.cos(e.pos.h)\nlocal text = dot >= 0 and \"Front\" or \"Back\"\nreturn { aType = \"Alert\", alertText = text, alertTTS = true, alertDuration = 5000 }",
+			name = "Unseen Force - Directional Shotcalls",
+			uuid = "a1c503d7-7496-ebbd-ae5f-70fa8d331afe",
+			version = 2,
+		},
+	},
+
+{
+		data = 
+		{
+			actions = 
+			{
+				
+				{
+					data = 
+					{
+						aType = "Lua",
+						actionLua = "local flags = Argus2.RenderFlags\nlocal drawTimeout = 30000\nlocal drawUUIDs = data.UnseenForceStaticDrawUUIDs\nif not drawUUIDs then\n    drawUUIDs = {}\n    data.UnseenForceStaticDrawUUIDs = drawUUIDs\nend\n\nlocal greenCircleDrawer = TensorCore.getCachedFlatDrawer(\n    0xFF00FF00,\n    nil,\n    0xFF00FF00,\n    0xFF000000,\n    0.25,\n    0,\n    flags.FLAG_RENDER_OVERLAY\n)\n\n-- Forward branch: fixed north-side pair at the x=520, z=-396 pivot.\nlocal northArrowUUID = Argus2.addTimedArrowFilled(\n    drawTimeout,\n    520.00,\n    0.1,\n    -396.50,\n    2.5,\n    0.625,\n    1,\n    1.75,\n    math.pi,\n    0xCCFF0000,\n    0xCCFF0000,\n    nil,\n    0,\n    nil,\n    nil,\n    0xFF000000,\n    0.5,\n    0,\n    0.8,\n    0,\n    false,\n    0,\n    true,\n    flags.FLAG_RENDER_OVERLAY,\n    0,\n    0,\n    0,\n    nil\n)\nif northArrowUUID then\n    drawUUIDs[#drawUUIDs + 1] = northArrowUUID\nend\n\nlocal northCircleUUID = greenCircleDrawer:addTimedCircle(\n    drawTimeout,\n    520.00,\n    0.1,\n    -396.00,\n    0.5,\n    0,\n    false,\n    true,\n    flags.FLAG_RENDER_OVERLAY\n)\nif northCircleUUID then\n    drawUUIDs[#drawUUIDs + 1] = northCircleUUID\nend\n\n-- Mirrored pair across z=-420, with the same arrow-to-circle spacing.\nlocal southArrowUUID = Argus2.addTimedArrowFilled(\n    drawTimeout,\n    520.00,\n    0.1,\n    -443.50,\n    2.5,\n    0.625,\n    1,\n    1.75,\n    0,\n    0xCCFF0000,\n    0xCCFF0000,\n    nil,\n    0,\n    nil,\n    nil,\n    0xFF000000,\n    0.5,\n    0,\n    0.8,\n    0,\n    false,\n    0,\n    true,\n    flags.FLAG_RENDER_OVERLAY,\n    0,\n    0,\n    0,\n    nil\n)\nif southArrowUUID then\n    drawUUIDs[#drawUUIDs + 1] = southArrowUUID\nend\n\nlocal southCircleUUID = greenCircleDrawer:addTimedCircle(\n    drawTimeout,\n    520.00,\n    0.1,\n    -444.00,\n    0.5,\n    0,\n    false,\n    true,\n    flags.FLAG_RENDER_OVERLAY\n)\nif southCircleUUID then\n    drawUUIDs[#drawUUIDs + 1] = southCircleUUID\nend\n\nself.used = true",
+						alertTTS = true,
+						alertText = "f",
+						conditions = 
+						{
+							
+							{
+								"a4e9af5f-0a99-407a-bc29-a8db6acee16d",
+								true,
+							},
+							
+							{
+								"f372bf39-d895-16c7-8a6a-113d12d0a350",
+								true,
+							},
+						},
+						name = "Knock forward to boss",
+						uuid = "2a454c07-f57f-9f45-b5bd-13494d6ac31c",
+						version = 2.1,
+					},
+				},
+				
+				{
+					data = 
+					{
+						aType = "Lua",
+						actionLua = "data.UFfwd = false\nself.used = true",
+						conditions = 
+						{
+							
+							{
+								"8f2fb38e-85f1-44c4-bb91-5352460fa8f7",
+								true,
+							},
+						},
+						name = "Clear UF Forward Flag",
+						uuid = "371517fa-0e86-b04b-b59a-d8b89fd246f1",
+						version = 2.1,
+					},
+				},
+				
+				{
+					data = 
+					{
+						aType = "Lua",
+						actionLua = "local flags = Argus2.RenderFlags\nlocal drawTimeout = 30000\nlocal drawUUIDs = data.UnseenForceStaticDrawUUIDs\nif not drawUUIDs then\n    drawUUIDs = {}\n    data.UnseenForceStaticDrawUUIDs = drawUUIDs\nend\n\nlocal greenCircleDrawer = TensorCore.getCachedFlatDrawer(\n    0xFF00FF00,\n    nil,\n    0xFF00FF00,\n    0xFF000000,\n    0.25,\n    0,\n    flags.FLAG_RENDER_OVERLAY\n)\n\n-- Backward branch: fixed north-side pair at the x=520, z=-396 pivot.\nlocal northArrowUUID = Argus2.addTimedArrowFilled(\n    drawTimeout,\n    520.00,\n    0.1,\n    -395.50,\n    2.5,\n    0.625,\n    1,\n    1.75,\n    0,\n    0xCCFF0000,\n    0xCCFF0000,\n    nil,\n    0,\n    nil,\n    nil,\n    0xFF000000,\n    0.5,\n    0,\n    0.8,\n    0,\n    false,\n    0,\n    true,\n    flags.FLAG_RENDER_OVERLAY,\n    0,\n    0,\n    0,\n    nil\n)\nif northArrowUUID then\n    drawUUIDs[#drawUUIDs + 1] = northArrowUUID\nend\n\nlocal northCircleUUID = greenCircleDrawer:addTimedCircle(\n    drawTimeout,\n    520.00,\n    0.1,\n    -396.00,\n    0.5,\n    0,\n    false,\n    true,\n    flags.FLAG_RENDER_OVERLAY\n)\nif northCircleUUID then\n    drawUUIDs[#drawUUIDs + 1] = northCircleUUID\nend\n\n-- Mirrored pair across z=-420, with the same arrow-to-circle spacing.\nlocal southArrowUUID = Argus2.addTimedArrowFilled(\n    drawTimeout,\n    520.00,\n    0.1,\n    -444.50,\n    2.5,\n    0.625,\n    1,\n    1.75,\n    math.pi,\n    0xCCFF0000,\n    0xCCFF0000,\n    nil,\n    0,\n    nil,\n    nil,\n    0xFF000000,\n    0.5,\n    0,\n    0.8,\n    0,\n    false,\n    0,\n    true,\n    flags.FLAG_RENDER_OVERLAY,\n    0,\n    0,\n    0,\n    nil\n)\nif southArrowUUID then\n    drawUUIDs[#drawUUIDs + 1] = southArrowUUID\nend\n\nlocal southCircleUUID = greenCircleDrawer:addTimedCircle(\n    drawTimeout,\n    520.00,\n    0.1,\n    -444.00,\n    0.5,\n    0,\n    false,\n    true,\n    flags.FLAG_RENDER_OVERLAY\n)\nif southCircleUUID then\n    drawUUIDs[#drawUUIDs + 1] = southCircleUUID\nend\n\nself.used = true",
+						alertTTS = true,
+						alertText = "b",
+						conditions = 
+						{
+							
+							{
+								"4fe72d7a-5ac9-e59b-b69e-6dbc878d7f6e",
+								true,
+							},
+							
+							{
+								"f372bf39-d895-16c7-8a6a-113d12d0a350",
+								true,
+							},
+						},
+						name = "Knock backward to boss",
+						uuid = "e6ea00a1-5b94-8b3c-853d-9b6839550f85",
+						version = 2.1,
+					},
+				},
+				
+				{
+					data = 
+					{
+						aType = "Lua",
+						actionLua = "data.UFbwd = false\nself.used = true",
+						alertTTS = true,
+						alertText = "c",
+						conditions = 
+						{
+							
+							{
+								"d96c0819-bac9-c5e5-90a3-09e15f76d28d",
+								true,
+							},
+						},
+						name = "Clear UF Backward Flag",
+						uuid = "dff5129f-7c95-5c38-96ee-bcb92a4931dc",
+						version = 2.1,
+					},
+				},
+			},
+			conditions = 
+			{
+				
+				{
+					data = 
+					{
+						category = "Lua",
+						conditionLua = "return data.UFfwd == true",
+						name = "UF Forward",
+						uuid = "a4e9af5f-0a99-407a-bc29-a8db6acee16d",
+						version = 3,
+					},
+				},
+				
+				{
+					data = 
+					{
+						category = "Lua",
+						conditionLua = "return data.UFbwd == true",
+						name = "UF Backward",
+						uuid = "4fe72d7a-5ac9-e59b-b69e-6dbc878d7f6e",
+						version = 3,
+					},
+				},
+				
+				{
+					data = 
+					{
+						actionUUID = "2a454c07-f57f-9f45-b5bd-13494d6ac31c",
+						category = "Action",
+						name = "Forward Arrow Used (Boss)",
+						uuid = "8f2fb38e-85f1-44c4-bb91-5352460fa8f7",
+						version = 3,
+					},
+				},
+				
+				{
+					data = 
+					{
+						actionUUID = "e6ea00a1-5b94-8b3c-853d-9b6839550f85",
+						category = "Action",
+						name = "Backward Arrow Used (Boss)",
+						uuid = "d96c0819-bac9-c5e5-90a3-09e15f76d28d",
+						version = 3,
+					},
+				},
+				
+				{
+					data = 
+					{
+						category = "Lua",
+						conditionLua = "return TensorReactions_CurrentCombatTimer >= 85 and TensorReactions_CurrentCombatTimer <= 95",
+						name = "Current Timer 85-95s",
+						uuid = "f372bf39-d895-16c7-8a6a-113d12d0a350",
+						version = 3,
+					},
+				},
+			},
+			displayPath = "Draws/Lauda the Spellcleaver",
+			name = "Unseen Force - Arrow/Circle Draws",
+			uuid = "f4f193e5-39a3-b606-9fd4-73be7333cf79",
+			version = 2,
+		},
+	},
+
+{
+		data = 
+		{
+			actions = 
+			{
+				
+				{
+					data = 
+					{
+						aType = "Lua",
+						actionLua = "AnyoneCore.BST.Settings.Dashes = false\nself.used = true",
+						conditions = 
+						{
+							
+							{
+								"3a5581f5-0950-cc92-8ad7-58d894058321",
+								true,
+							},
+							
+							{
+								"49964ead-edea-2483-bbaa-2b68540ad4c5",
+								true,
+							},
+						},
+						name = "Hold Dashes",
+						uuid = "40cf3b2c-e324-ee7d-a70f-625e8dea0654",
+						version = 2.1,
+					},
+				},
+				
+				{
+					data = 
+					{
+						aType = "Alert",
+						alertScale = 2,
+						alertTTS = true,
+						alertText = "Face Arrow",
+						alertVolume = 100,
+						conditions = 
+						{
+							
+							{
+								"3a5581f5-0950-cc92-8ad7-58d894058321",
+								true,
+							},
+							
+							{
+								"49964ead-edea-2483-bbaa-2b68540ad4c5",
+								true,
+							},
+						},
+						name = "Face Arrow TTS on all CD markers",
+						uuid = "73aef7b0-9535-f7ba-9a30-6c7be53ccd52",
+						version = 2.1,
+					},
+				},
+				
+				{
+					data = 
+					{
+						aType = "Lua",
+						actionLua = "local currentTime = TensorReactions_CurrentCombatTimer\nlocal markerStartTime = data.UnseenForceCountdownMarkerStartTime\nif not markerStartTime then\n    markerStartTime = currentTime\n    data.UnseenForceCountdownMarkerStartTime = markerStartTime\nend\n\nif currentTime - markerStartTime >= 5 then\n    if currentTime < 95 or currentTime > 105 then\n        data.UnseenForceCountdownMarkerStartTime = nil\n        self.used = true\n        return\n    end\n\n    local drawUUIDs = data.UnseenForceStaticDrawUUIDs\n    if drawUUIDs then\n        for i = 1, #drawUUIDs do\n            local drawUUID = drawUUIDs[i]\n            if drawUUID then\n                Argus.deleteTimedShape(drawUUID)\n            end\n            drawUUIDs[i] = nil\n        end\n        data.UnseenForceStaticDrawUUIDs = nil\n    end\n\n    data.UnseenForceCountdownMarkerStartTime = nil\n    self.used = true\nend",
+						conditions = 
+						{
+							
+							{
+								"3a5581f5-0950-cc92-8ad7-58d894058321",
+								true,
+							},
+							
+							{
+								"49964ead-edea-2483-bbaa-2b68540ad4c5",
+								true,
+							},
+						},
+						name = "Clear draws after 1st CD marker",
+						uuid = "c39c7df9-feec-36e9-a451-f08854724f73",
+						version = 2.1,
+					},
+				},
+				
+				{
+					data = 
+					{
+						aType = "Lua",
+						actionLua = "local currentTime = TensorReactions_CurrentCombatTimer\n\nif not self.enableDashesStartedAt then\n    self.enableDashesStartedAt = currentTime\nend\n\nif currentTime - self.enableDashesStartedAt >= 6 then\n    AnyoneCore.BST.Settings.Dashes = true\n    self.used = true\nend",
+						conditions = 
+						{
+							
+							{
+								"3a5581f5-0950-cc92-8ad7-58d894058321",
+								true,
+							},
+							
+							{
+								"49964ead-edea-2483-bbaa-2b68540ad4c5",
+								true,
+							},
+						},
+						name = "Enable Dashes",
+						uuid = "79e48e21-ea23-ab6a-8484-6a7eab18b199",
+						version = 2.1,
+					},
+				},
+			},
+			conditions = 
+			{
+				
+				{
+					data = 
+					{
+						category = "Event",
+						conditionType = 9,
+						dequeueIfLuaFalse = true,
+						eventArgType = 2,
+						eventMarkerID = 276,
+						name = "Countdown Marker",
+						partyTargetType = "Event Entity",
+						uuid = "3a5581f5-0950-cc92-8ad7-58d894058321",
+						version = 3,
+					},
+				},
+				
+				{
+					data = 
+					{
+						category = "Lua",
+						conditionLua = "local player = TensorCore.mGetPlayer()\nreturn player ~= nil and eventArgs.entityID == player.id",
+						dequeueIfLuaFalse = true,
+						name = "Marker On Self",
+						uuid = "49964ead-edea-2483-bbaa-2b68540ad4c5",
+						version = 3,
+					},
+				},
+			},
+			displayPath = "Draws/Lauda the Spellcleaver",
+			eventType = 4,
+			name = "Countdown Marker",
+			timeout = 8,
+			uuid = "e48ecc56-5c7b-4077-b1c3-b3e8ec22279e",
+			version = 2,
+		},
+	},
+
+{
+		data = 
+		{
+			actions = 
+			{
+				
+				{
+					data = 
+					{
+						aType = "Lua",
+						actionLua = "local currentTime = TensorReactions_CurrentCombatTimer\nif not self.lockFaceToggledOn then\n    self.lockFaceStartedAt = currentTime\n    data.UnseenForceCountdownMarkerStartTime = currentTime\n    AnyoneCore.BST.RequestAction(\"lockFace\")\n    self.lockFaceToggledOn = true\nend\n\nlocal lockFaceStartTime = self.lockFaceStartedAt\nif lockFaceStartTime and currentTime - lockFaceStartTime >= 6 then\n    AnyoneCore.BST.RequestAction(\"lockFace\")\n    self.lockFaceToggledOn = false\n    self.used = true\nend",
+						conditions = 
+						{
+							
+							{
+								"3a5581f5-0950-cc92-8ad7-58d894058321",
+								true,
+							},
+							
+							{
+								"49964ead-edea-2483-bbaa-2b68540ad4c5",
+								true,
+							},
+						},
+						name = "Lock Face Until Any CD Markers Clear",
+						uuid = "c820f31c-1699-9a9a-b90f-61d86749090a",
+						version = 2.1,
+					},
+				},
+			},
+			conditions = 
+			{
+				
+				{
+					data = 
+					{
+						category = "Event",
+						conditionType = 9,
+						dequeueIfLuaFalse = true,
+						eventArgType = 2,
+						eventMarkerID = 276,
+						name = "Countdown Marker",
+						partyTargetType = "Event Entity",
+						uuid = "3a5581f5-0950-cc92-8ad7-58d894058321",
+						version = 3,
+					},
+				},
+				
+				{
+					data = 
+					{
+						category = "Lua",
+						conditionLua = "local player = TensorCore.mGetPlayer()\nreturn player ~= nil and eventArgs.entityID == player.id",
+						dequeueIfLuaFalse = true,
+						name = "Marker On Self",
+						uuid = "49964ead-edea-2483-bbaa-2b68540ad4c5",
+						version = 3,
+					},
+				},
+			},
+			displayPath = "Draws/Lauda the Spellcleaver",
+			eventType = 4,
+			name = "Auto Lock Face (Optional)",
+			timeout = 8,
+			uuid = "b43080d1-70de-2f8e-8640-596496734a4d",
+			version = 2,
+		},
+	},
+
+{
+		data = 
+		{
+			actions = 
+			{
+				
+				{
+					data = 
+					{
+						aType = "Lua",
+						actionLua = "local flags = Argus2.RenderFlags\n\n-- The linked AOE condition admits Gluttonous Gutting and Gluttonous Goring.\nlocal isGoring = eventArgs.aoeID == 49449\n\n-- Find the safe cubby and endpoint from this AOE's live position, heading, and length.\nlocal heading = eventArgs.heading\nlocal forwardX, forwardZ = math.sin(heading), math.cos(heading)\nlocal cubbyInset = 2.125\nlocal safeX = eventArgs.x - forwardX * cubbyInset\nlocal safeZ = eventArgs.z - forwardZ * cubbyInset\n\nlocal targetX, targetZ, targetDirectionX, targetDirectionZ, zDirection\nif isGoring then\n    -- The Goring line faces into the arena. Do not add a second 40y translation.\n    local origin = {x = eventArgs.x, y = eventArgs.y, z = eventArgs.z}\n    local safePosition = TensorCore.getPosInDirection(origin, heading, cubbyInset)\n    local targetPosition = TensorCore.getPosInDirection(safePosition, heading, eventArgs.aoeLength)\n    safeX, safeZ = safePosition.x, safePosition.z\n    targetX, targetZ = targetPosition.x, targetPosition.z\n    targetDirectionX = (targetX - safeX) / eventArgs.aoeLength\n    targetDirectionZ = (targetZ - safeZ) / eventArgs.aoeLength\nelse\n    zDirection = forwardZ >= 0 and 1 or -1\n    targetDirectionX, targetDirectionZ = 0, zDirection\n    targetX = safeX\n    targetZ = safeZ + zDirection * 40\nend\n\nif isGoring then\n    safeX, targetX = targetX, safeX\n    safeZ, targetZ = targetZ, safeZ\nend\n\n-- Unit vector from the live safe cubby toward the marker endpoint.\nlocal cubbyToMarkerX = targetX - safeX\nlocal cubbyToMarkerZ = targetZ - safeZ\nlocal cubbyToMarkerLength = math.sqrt(cubbyToMarkerX * cubbyToMarkerX + cubbyToMarkerZ * cubbyToMarkerZ)\nlocal awayFromCubbyX = cubbyToMarkerX / cubbyToMarkerLength\nlocal awayFromCubbyZ = cubbyToMarkerZ / cubbyToMarkerLength\nlocal arrowOffsetAway = 5\nlocal circleOffsetAway = 6\n\n-- Place the forward arrow just behind the endpoint marker.\nlocal arrowTailX = targetX - targetDirectionX * 0.5 + awayFromCubbyX * arrowOffsetAway\nlocal arrowTailZ = targetZ - targetDirectionZ * 0.5 + awayFromCubbyZ * arrowOffsetAway\nlocal arrowHeading\nif isGoring then\n    arrowHeading = heading\nelse\n    arrowHeading = zDirection > 0 and math.pi or 0\nend\n\n-- Half-scale arrow with a 4y body and 1y head (5y total).\nArgus2.addTimedArrowFilled(\n    math.floor(eventArgs.duration * 1000),\n    arrowTailX,\n    eventArgs.y + 0.1,\n    arrowTailZ,\n    2.5,\n    0.625,\n    1,\n    1.75,\n    arrowHeading,\n    0xCCFF0000,\n    0xCCFF0000,\n    nil,\n    0,\n    nil,\n    nil,\n    0xFF000000,\n    0.5,\n    0,\n    0.8,\n    0,\n    false,\n    0,\n    true,\n    flags.FLAG_RENDER_OVERLAY,\n    0,\n    0,\n    0,\n    nil\n)\n\n-- Mark the calculated endpoint with a 0.5y green circle and black outline.\nlocal drawDuration = math.floor(eventArgs.duration * 1000)\nlocal greenCircleDrawer = TensorCore.getCachedFlatDrawer(\n    0xFF00FF00,\n    nil,\n    0xFF00FF00,\n    0xFF000000,\n    0.25,\n    0,\n    flags.FLAG_RENDER_OVERLAY\n)\ngreenCircleDrawer:addTimedCircle(\n    drawDuration,\n    targetX + awayFromCubbyX * circleOffsetAway,\n    eventArgs.y + 0.1,\n    targetZ + awayFromCubbyZ * circleOffsetAway,\n    0.5,\n    0,\n    false,\n    true,\n    flags.FLAG_RENDER_OVERLAY\n)\n\n-- Cover the live safe cubby with a 50% opaque green 5 x 4.25y mask.\nlocal safeMaskDrawer = TensorCore.getCachedFlatDrawer(\n    0x8000FF00,\n    nil,\n    0x8000FF00,\n    nil,\n    0,\n    0,\n    flags.FLAG_RENDER_UI\n)\nsafeMaskDrawer:addTimedCenteredRect(\n    drawDuration,\n    safeX,\n    eventArgs.y + 0.1,\n    safeZ,\n    4.25,\n    5,\n    heading,\n    0,\n    false,\n    true,\n    flags.FLAG_RENDER_UI\n)\n\nself.used = true",
+						conditions = 
+						{
+							
+							{
+								"a4e9af5f-0a99-407a-bc29-a8db6acee16d",
+								true,
+							},
+							
+							{
+								"eac5178c-f4a7-4742-9485-804f4077912a",
+								true,
+							},
+						},
+						name = "Knock forward to safe cubby",
+						uuid = "2a454c07-f57f-9f45-b5bd-13494d6ac31c",
+						version = 2.1,
+					},
+				},
+				
+				{
+					data = 
+					{
+						aType = "Lua",
+						actionLua = "data.UFfwd = false\nself.used = true",
+						conditions = 
+						{
+							
+							{
+								"8f2fb38e-85f1-44c4-bb91-5352460fa8f7",
+								true,
+							},
+						},
+						name = "Clear UF Forward Flag",
+						uuid = "371517fa-0e86-b04b-b59a-d8b89fd246f1",
+						version = 2.1,
+					},
+				},
+				
+				{
+					data = 
+					{
+						aType = "Lua",
+						actionLua = "local flags = Argus2.RenderFlags\n\n-- The linked AOE condition admits Gluttonous Gutting and Gluttonous Goring.\nlocal isGoring = eventArgs.aoeID == 49449\n\n-- Find the safe cubby and endpoint from this AOE's live position, heading, and length.\nlocal heading = eventArgs.heading\nlocal forwardX, forwardZ = math.sin(heading), math.cos(heading)\nlocal cubbyInset = 2.125\nlocal safeX = eventArgs.x - forwardX * cubbyInset\nlocal safeZ = eventArgs.z - forwardZ * cubbyInset\n\nlocal targetX, targetZ, targetDirectionX, targetDirectionZ, zDirection\nif isGoring then\n    -- The Goring line faces into the arena. Do not add a second 40y translation.\n    local origin = {x = eventArgs.x, y = eventArgs.y, z = eventArgs.z}\n    local safePosition = TensorCore.getPosInDirection(origin, heading, cubbyInset)\n    local targetPosition = TensorCore.getPosInDirection(safePosition, heading, eventArgs.aoeLength)\n    safeX, safeZ = safePosition.x, safePosition.z\n    targetX, targetZ = targetPosition.x, targetPosition.z\n    targetDirectionX = (targetX - safeX) / eventArgs.aoeLength\n    targetDirectionZ = (targetZ - safeZ) / eventArgs.aoeLength\nelse\n    zDirection = forwardZ >= 0 and 1 or -1\n    targetDirectionX, targetDirectionZ = 0, zDirection\n    targetX = safeX\n    targetZ = safeZ + zDirection * 40\nend\n\nif isGoring then\n    safeX, targetX = targetX, safeX\n    safeZ, targetZ = targetZ, safeZ\nend\n\n-- Unit vector from the live safe cubby toward the marker endpoint.\nlocal cubbyToMarkerX = targetX - safeX\nlocal cubbyToMarkerZ = targetZ - safeZ\nlocal cubbyToMarkerLength = math.sqrt(cubbyToMarkerX * cubbyToMarkerX + cubbyToMarkerZ * cubbyToMarkerZ)\nlocal awayFromCubbyX = cubbyToMarkerX / cubbyToMarkerLength\nlocal awayFromCubbyZ = cubbyToMarkerZ / cubbyToMarkerLength\nlocal arrowOffsetAway = 5\nlocal circleOffsetAway = 6\n\n-- Place the backward arrow just beyond the endpoint marker.\nlocal arrowTailX = targetX + targetDirectionX * 0.5 + awayFromCubbyX * arrowOffsetAway\nlocal arrowTailZ = targetZ + targetDirectionZ * 0.5 + awayFromCubbyZ * arrowOffsetAway\nlocal arrowHeading\nif isGoring then\n    arrowHeading = heading + math.pi\nelse\n    arrowHeading = zDirection > 0 and 0 or math.pi\nend\n\n-- Blue arrow with a 2.5y body and 1y head (3.5y total).\nArgus2.addTimedArrowFilled(\n    math.floor(eventArgs.duration * 1000),\n    arrowTailX,\n    eventArgs.y + 0.1,\n    arrowTailZ,\n    2.5,\n    0.625,\n    1,\n    1.75,\n    arrowHeading,\n    0xCCFF0000,\n    0xCCFF0000,\n    nil,\n    0,\n    nil,\n    nil,\n    0xFF000000,\n    0.5,\n    0,\n    0.8,\n    0,\n    false,\n    0,\n    true,\n    flags.FLAG_RENDER_OVERLAY,\n    0,\n    0,\n    0,\n    nil\n)\n\n-- Mark the calculated endpoint with a 0.5y green circle and black outline.\nlocal drawDuration = math.floor(eventArgs.duration * 1000)\nlocal greenCircleDrawer = TensorCore.getCachedFlatDrawer(\n    0xFF00FF00,\n    nil,\n    0xFF00FF00,\n    0xFF000000,\n    0.25,\n    0,\n    flags.FLAG_RENDER_OVERLAY\n)\ngreenCircleDrawer:addTimedCircle(\n    drawDuration,\n    targetX + awayFromCubbyX * circleOffsetAway,\n    eventArgs.y + 0.1,\n    targetZ + awayFromCubbyZ * circleOffsetAway,\n    0.5,\n    0,\n    false,\n    true,\n    flags.FLAG_RENDER_OVERLAY\n)\n\n-- Cover the live safe cubby with a 50% opaque green 5 x 4.25y mask.\nlocal safeMaskDrawer = TensorCore.getCachedFlatDrawer(\n    0x8000FF00,\n    nil,\n    0x8000FF00,\n    nil,\n    0,\n    0,\n    flags.FLAG_RENDER_UI\n)\nsafeMaskDrawer:addTimedCenteredRect(\n    drawDuration,\n    safeX,\n    eventArgs.y + 0.1,\n    safeZ,\n    4.25,\n    5,\n    heading,\n    0,\n    false,\n    true,\n    flags.FLAG_RENDER_UI\n)\n\nself.used = true",
+						conditions = 
+						{
+							
+							{
+								"4fe72d7a-5ac9-e59b-b69e-6dbc878d7f6e",
+								true,
+							},
+							
+							{
+								"eac5178c-f4a7-4742-9485-804f4077912a",
+								true,
+							},
+						},
+						name = "Knock backward to safe cubby",
+						uuid = "e6ea00a1-5b94-8b3c-853d-9b6839550f85",
+						version = 2.1,
+					},
+				},
+				
+				{
+					data = 
+					{
+						aType = "Lua",
+						actionLua = "data.UFbwd = false\nself.used = true",
+						conditions = 
+						{
+							
+							{
+								"d96c0819-bac9-c5e5-90a3-09e15f76d28d",
+								true,
+							},
+						},
+						name = "Clear CD Backward Flag",
+						uuid = "dff5129f-7c95-5c38-96ee-bcb92a4931dc",
+						version = 2.1,
+					},
+				},
+			},
+			conditions = 
+			{
+				
+				{
+					data = 
+					{
+						category = "Lua",
+						conditionLua = "return data.UFfwd == true",
+						name = "UF Forward",
+						uuid = "a4e9af5f-0a99-407a-bc29-a8db6acee16d",
+						version = 3,
+					},
+				},
+				
+				{
+					data = 
+					{
+						category = "Lua",
+						conditionLua = "return data.UFbwd == true",
+						name = "UF Backward",
+						uuid = "4fe72d7a-5ac9-e59b-b69e-6dbc878d7f6e",
+						version = 3,
+					},
+				},
+				
+				{
+					data = 
+					{
+						actionUUID = "2a454c07-f57f-9f45-b5bd-13494d6ac31c",
+						category = "Action",
+						name = "Forward Arrow Used (GG)",
+						uuid = "8f2fb38e-85f1-44c4-bb91-5352460fa8f7",
+						version = 3,
+					},
+				},
+				
+				{
+					data = 
+					{
+						actionUUID = "e6ea00a1-5b94-8b3c-853d-9b6839550f85",
+						category = "Action",
+						name = "Backward Arrow Used (GG)",
+						uuid = "d96c0819-bac9-c5e5-90a3-09e15f76d28d",
+						version = 3,
+					},
+				},
+				
+				{
+					data = 
+					{
+						category = "Lua",
+						conditionLua = "local common = eventArgs.contentID == 14693\n    and eventArgs.aoeLength > 0\n    and eventArgs.duration > 0\n\nlocal gutting = eventArgs.aoeName == \"Gluttonous Gutting\"\n    and eventArgs.aoeID == 49446\n    and eventArgs.aoeCastType == 12\n    and eventArgs.aoeWidth > 0\n\nlocal goring = eventArgs.aoeName == \"Gluttonous Goring\"\n    and eventArgs.aoeID == 49449\n\nreturn common and (gutting or goring)",
+						dequeueIfLuaFalse = true,
+						name = "Gutting or Goring AOE",
+						uuid = "eac5178c-f4a7-4742-9485-804f4077912a",
+						version = 3,
+					},
+				},
+			},
+			displayPath = "Draws/Lauda the Spellcleaver",
+			eventType = 18,
+			name = "Gluttonous Gutting/Goring - Draws",
+			timeout = 15,
+			uuid = "37559209-6943-0c77-9254-7b1d9be86c1f",
+			version = 2,
+		},
+	},
+
+{
 		data = 
 		{
 			displayPath = "Draws",
@@ -2399,8 +3179,8 @@ local tbl =
 		},
 		objectType = "folder",
 	},
-	
-	{
+
+{
 		data = 
 		{
 			actions = 
@@ -2468,8 +3248,8 @@ local tbl =
 			version = 2,
 		},
 	},
-	
-	{
+
+{
 		data = 
 		{
 			actions = 
@@ -2516,8 +3296,8 @@ local tbl =
 			version = 2,
 		},
 	},
-	
-	{
+
+{
 		data = 
 		{
 			actions = 
@@ -2658,8 +3438,8 @@ local tbl =
 			version = 2,
 		},
 	},
-	
-	{
+
+{
 		data = 
 		{
 			actions = 
@@ -2707,8 +3487,408 @@ local tbl =
 			version = 2,
 		},
 	},
-	
-	{
+
+{
+		data = 
+		{
+			actions = 
+			{
+				
+				{
+					data = 
+					{
+						displayPath = "",
+						name = "Donut",
+						uuid = "6cb0ae3c-e2b3-a7cb-a28b-2d121b098da6",
+					},
+					objectType = "folder",
+				},
+				
+				{
+					data = 
+					{
+						aType = "Alert",
+						actionID = 46750,
+						alertPriority = 2,
+						alertScale = 2,
+						alertTTS = true,
+						alertText = "In",
+						alertVolume = 100,
+						conditions = 
+						{
+							
+							{
+								"e0c893c1-93ac-0e87-a2bc-227880d4ca5d",
+								true,
+							},
+							
+							{
+								"9ef2f395-5448-32a9-ab7d-1df893cfb7c8",
+								true,
+							},
+							
+							{
+								"881d0679-59d7-de46-8dbf-04b02add16c8",
+								true,
+							},
+							
+							{
+								"39bb9583-fac7-6af7-90c3-9dd52ae36576",
+								true,
+							},
+						},
+						displayPath = "Donut",
+						name = "In Alert",
+						targetType = "Current Target",
+						uuid = "b98c2141-7695-1106-be9b-685b10f41f1d",
+						version = 2.1,
+					},
+				},
+				
+				{
+					data = 
+					{
+						aType = "Lua",
+						actionLua = "data.sphinx_banish_donut_warning = data.sphinx_banish_donut_warning or {}\nlocal state = data.sphinx_banish_donut_warning\nif state.drawer == nil then\n    state.drawer = TensorCore.getCachedDrawer(0x00000000, nil, 0xFF0000FF)\n    state.drawer:setGradient(0, 0, 0)\nend\nstate.drawer:addTimedDonutOnEnt(4718, eventArgs.entityID, 10, 60)\nself.used = true",
+						conditions = 
+						{
+							
+							{
+								"e0c893c1-93ac-0e87-a2bc-227880d4ca5d",
+								true,
+							},
+							
+							{
+								"9ef2f395-5448-32a9-ab7d-1df893cfb7c8",
+								true,
+							},
+							
+							{
+								"881d0679-59d7-de46-8dbf-04b02add16c8",
+								true,
+							},
+							
+							{
+								"39bb9583-fac7-6af7-90c3-9dd52ae36576",
+								true,
+							},
+						},
+						displayPath = "Donut",
+						name = "Draw donut AOE",
+						uuid = "9207490f-3159-3319-b321-5a7721cf5f9f",
+						version = 2.1,
+					},
+				},
+				
+				{
+					data = 
+					{
+						displayPath = "",
+						name = "Point-blank AOE",
+						uuid = "6c151c9a-7cb2-372c-bef0-ca9288e9555d",
+					},
+					objectType = "folder",
+				},
+				
+				{
+					data = 
+					{
+						aType = "Alert",
+						actionID = 46750,
+						alertPriority = 2,
+						alertScale = 2,
+						alertTTS = true,
+						alertText = "Out",
+						alertVolume = 100,
+						conditions = 
+						{
+							
+							{
+								"e0c893c1-93ac-0e87-a2bc-227880d4ca5d",
+								true,
+							},
+							
+							{
+								"9ef2f395-5448-32a9-ab7d-1df893cfb7c8",
+								true,
+							},
+							
+							{
+								"881d0679-59d7-de46-8dbf-04b02add16c8",
+								true,
+							},
+							
+							{
+								"62982c15-71cd-6a16-8998-afc5a35693b0",
+								true,
+							},
+						},
+						displayPath = "Point-blank AOE",
+						name = "Out Alert",
+						targetType = "Current Target",
+						uuid = "6d3bce37-2674-8a63-bbdb-8fd942fad328",
+						version = 2.1,
+					},
+				},
+				
+				{
+					data = 
+					{
+						aType = "Lua",
+						actionLua = "if eventArgs.entityContentID == 14665 then\n    local drawer = TensorCore.getCachedDrawer(\n        GUI:GetColorU32(1, 0, 0, 0),\n        nil,\n        GUI:GetColorU32(1, 0, 0, 1)\n    )\n    drawer:addTimedCircleOnEnt(5718, eventArgs.entityID, 18)\nend\nself.used = true",
+						conditions = 
+						{
+							
+							{
+								"e0c893c1-93ac-0e87-a2bc-227880d4ca5d",
+								true,
+							},
+							
+							{
+								"9ef2f395-5448-32a9-ab7d-1df893cfb7c8",
+								true,
+							},
+							
+							{
+								"62982c15-71cd-6a16-8998-afc5a35693b0",
+								true,
+							},
+						},
+						displayPath = "Point-blank AOE",
+						name = "Draw point-blank AOE",
+						uuid = "8628226a-0ee9-17e9-91b5-40eb8d84dd33",
+						version = 2.1,
+					},
+				},
+				
+				{
+					data = 
+					{
+						displayPath = "",
+						name = "Left",
+						uuid = "d9d65b64-566f-12b8-8d52-9d196369d9e1",
+					},
+					objectType = "folder",
+				},
+				
+				{
+					data = 
+					{
+						aType = "Alert",
+						actionID = 46750,
+						alertPriority = 2,
+						alertScale = 2,
+						alertTTS = true,
+						alertText = "Left",
+						alertVolume = 100,
+						conditions = 
+						{
+							
+							{
+								"e0c893c1-93ac-0e87-a2bc-227880d4ca5d",
+								true,
+							},
+							
+							{
+								"9ef2f395-5448-32a9-ab7d-1df893cfb7c8",
+								true,
+							},
+							
+							{
+								"881d0679-59d7-de46-8dbf-04b02add16c8",
+								true,
+							},
+							
+							{
+								"64799fec-429a-c00b-845a-6950cc793b28",
+								true,
+							},
+						},
+						displayPath = "Left",
+						name = "Left Alert",
+						targetType = "Current Target",
+						uuid = "e955d2cf-fe7b-65f3-b259-1bea46da5228",
+						version = 2.1,
+					},
+				},
+				
+				{
+					data = 
+					{
+						displayPath = "",
+						name = "Right",
+						uuid = "c6a2baa2-a166-c873-9d2e-599b156af73a",
+					},
+					objectType = "folder",
+				},
+				
+				{
+					data = 
+					{
+						aType = "Alert",
+						actionID = 46750,
+						alertPriority = 2,
+						alertScale = 2,
+						alertTTS = true,
+						alertText = "Right",
+						alertVolume = 100,
+						conditions = 
+						{
+							
+							{
+								"e0c893c1-93ac-0e87-a2bc-227880d4ca5d",
+								true,
+							},
+							
+							{
+								"9ef2f395-5448-32a9-ab7d-1df893cfb7c8",
+								true,
+							},
+							
+							{
+								"881d0679-59d7-de46-8dbf-04b02add16c8",
+								true,
+							},
+							
+							{
+								"34e007c2-35f0-15f2-b4c3-86407a189166",
+								true,
+							},
+						},
+						displayPath = "Right",
+						name = "Right Alert",
+						targetType = "Current Target",
+						uuid = "3e52744a-9b91-f770-97e7-ab20649c70ac",
+						version = 2.1,
+					},
+				},
+			},
+			conditions = 
+			{
+				
+				{
+					data = 
+					{
+						category = "Self",
+						conditionType = 8,
+						dequeueIfLuaFalse = true,
+						localMapIDList = 
+						{
+							1339,
+							1340,
+							1341,
+							1342,
+							1343,
+						},
+						localmapid = 1343,
+						name = "Board 5",
+						uuid = "e0c893c1-93ac-0e87-a2bc-227880d4ca5d",
+						version = 3,
+					},
+				},
+				
+				{
+					data = 
+					{
+						category = "Self",
+						conditionType = 7,
+						dequeueIfLuaFalse = true,
+						uuid = "9ef2f395-5448-32a9-ab7d-1df893cfb7c8",
+						version = 3,
+					},
+				},
+				
+				{
+					data = 
+					{
+						conditionType = 2,
+						contentid = 14665,
+						filterTargetType = "Current Target",
+						matchAnyBuff = true,
+						name = "Sphinx Piece",
+						uuid = "881d0679-59d7-de46-8dbf-04b02add16c8",
+						version = 3,
+					},
+				},
+				
+				{
+					data = 
+					{
+						category = "Event",
+						eventArgOptionType = 3,
+						eventArgType = 2,
+						eventSpellName = "Banish",
+						name = "Banish (Donut)",
+						spellIDList = 
+						{
+							49335,
+						},
+						uuid = "39bb9583-fac7-6af7-90c3-9dd52ae36576",
+						version = 3,
+					},
+				},
+				
+				{
+					data = 
+					{
+						category = "Event",
+						eventArgOptionType = 3,
+						eventArgType = 2,
+						eventSpellName = "Banish",
+						name = "Banish (Point-blank AOE)",
+						spellIDList = 
+						{
+							49336,
+							49337,
+						},
+						uuid = "62982c15-71cd-6a16-8998-afc5a35693b0",
+						version = 3,
+					},
+				},
+				
+				{
+					data = 
+					{
+						category = "Event",
+						eventArgType = 2,
+						eventSpellID = 49338,
+						eventSpellName = "Banish",
+						name = "Banish (Left)",
+						spellIDList = 
+						{
+							49341,
+						},
+						uuid = "64799fec-429a-c00b-845a-6950cc793b28",
+						version = 3,
+					},
+				},
+				
+				{
+					data = 
+					{
+						category = "Event",
+						eventArgType = 2,
+						eventSpellID = 49341,
+						eventSpellName = "Banish",
+						name = "Banish (Right)",
+						spellIDList = 
+						{
+							49341,
+						},
+						uuid = "34e007c2-35f0-15f2-b4c3-86407a189166",
+						version = 3,
+					},
+				},
+			},
+			displayPath = "Draws/Sphinx Piece",
+			eventType = 3,
+			name = "Banish Alerts + Draws",
+			uuid = "6e6cb8e1-6cbc-3833-b94f-1609772c7dc5",
+			version = 2,
+		},
+	},
+
+{
 		data = 
 		{
 			displayPath = "Draws",
@@ -2717,8 +3897,8 @@ local tbl =
 		},
 		objectType = "folder",
 	},
-	
-	{
+
+{
 		data = 
 		{
 			actions = 
@@ -2766,8 +3946,8 @@ local tbl =
 			version = 2,
 		},
 	},
-	
-	{
+
+{
 		data = 
 		{
 			actions = 
@@ -2815,8 +3995,8 @@ local tbl =
 			version = 2,
 		},
 	},
-	
-	{
+
+{
 		data = 
 		{
 			displayPath = "Draws",
@@ -2825,8 +4005,8 @@ local tbl =
 		},
 		objectType = "folder",
 	},
-	
-	{
+
+{
 		data = 
 		{
 			actions = 
@@ -2874,8 +4054,8 @@ local tbl =
 			version = 2,
 		},
 	},
-	
-	{
+
+{
 		data = 
 		{
 			actions = 
@@ -2903,8 +4083,8 @@ local tbl =
 			version = 2,
 		},
 	},
-	
-	{
+
+{
 		data = 
 		{
 			actions = 
@@ -2944,8 +4124,8 @@ local tbl =
 			version = 2,
 		},
 	},
-	
-	{
+
+{
 		data = 
 		{
 			displayPath = "Draws",
@@ -2954,8 +4134,8 @@ local tbl =
 		},
 		objectType = "folder",
 	},
-	
-	{
+
+{
 		data = 
 		{
 			actions = 
@@ -3004,8 +4184,8 @@ local tbl =
 			version = 2,
 		},
 	},
-	
-	{
+
+{
 		data = 
 		{
 			displayPath = "Draws",
@@ -3014,8 +4194,8 @@ local tbl =
 		},
 		objectType = "folder",
 	},
-	
-	{
+
+{
 		data = 
 		{
 			actions = 
@@ -3063,8 +4243,8 @@ local tbl =
 			version = 2,
 		},
 	},
-	
-	{
+
+{
 		data = 
 		{
 			actions = 
@@ -3122,8 +4302,8 @@ local tbl =
 			version = 2,
 		},
 	},
-	
-	{
+
+{
 		data = 
 		{
 			actions = 
@@ -3180,8 +4360,8 @@ local tbl =
 			version = 2,
 		},
 	},
-	
-	{
+
+{
 		data = 
 		{
 			actions = 
@@ -3230,8 +4410,8 @@ local tbl =
 			version = 2,
 		},
 	},
-	
-	{
+
+{
 		data = 
 		{
 			displayPath = "Draws",
@@ -3240,13 +4420,13 @@ local tbl =
 		},
 		objectType = "folder",
 	},
-	
-	{
+
+{
 		data = 
 		{
 			actions = 
 			{
-
+				
 				{
 					data = 
 					{
@@ -3254,7 +4434,7 @@ local tbl =
 						actionLua = "if eventArgs.entityID ~= Player.id then\n    self.used = true\n    return\nend\n\nlocal dangerChannel\nif eventArgs.buffID == 5537 then\n    dangerChannel = 49426\nelseif eventArgs.buffID == 5536 then\n    dangerChannel = 49425\nelse\n    self.used = true\n    return\nend\n\nlocal mt = MoogleTelegraphs and MoogleTelegraphs.Settings\nif mt and mt.aoeIDUserBlacklist then\n    mt.aoeIDUserBlacklist[dangerChannel] = nil\nend\n\nself.used = true",
 						conditions = 
 						{
-
+							
 							{
 								"1d902c80-71b1-c95d-9f2c-027ffd058911",
 								true,
@@ -3268,15 +4448,16 @@ local tbl =
 			},
 			conditions = 
 			{
-
+				
 				{
 					data = 
 					{
 						category = "Event",
 						dequeueIfLuaFalse = true,
-						eventArgOptionType = 0,
+						eventArgOptionType = 2,
 						eventArgType = 3,
 						eventOwnerContentID = 14688,
+						eventOwnerName = "King Ahriman Piece",
 						name = "Ahriman Debuff Owner",
 						uuid = "1d902c80-71b1-c95d-9f2c-027ffd058911",
 						version = 3,
@@ -3286,12 +4467,12 @@ local tbl =
 			displayPath = "Draws/Ahriman Piece",
 			eventType = 8,
 			name = "Ahriman Double Vision - Show Dangerous Gaze",
-			uuid = "af122da8-b6e9-7231-8d41-02f2c139a752",
+			uuid = "9dc51acd-9242-0dce-be03-c06500bceeb3",
 			version = 2,
 		},
 	},
-	
-	{
+
+{
 		data = 
 		{
 			actions = 
@@ -3339,8 +4520,8 @@ local tbl =
 			version = 2,
 		},
 	},
-	
-	{
+
+{
 		data = 
 		{
 			actions = 
@@ -3388,13 +4569,13 @@ local tbl =
 			version = 2,
 		},
 	},
-	
-	{
+
+{
 		data = 
 		{
 			actions = 
 			{
-
+				
 				{
 					data = 
 					{
@@ -3402,12 +4583,12 @@ local tbl =
 						actionLua = "AnyoneCore.BST.Settings.Resummon = false\nAnyoneCore.BST.RequestAction(\"partingBlow\")\nself.used = true",
 						conditions = 
 						{
-
+							
 							{
 								"0f43b1cd-b737-b270-8467-200f5eaf8130",
 								true,
 							},
-
+							
 							{
 								"93fedc7f-e709-1cc7-a45c-b052678a0864",
 								true,
@@ -3421,26 +4602,26 @@ local tbl =
 			},
 			conditions = 
 			{
-
+				
 				{
 					data = 
 					{
 						category = "Event",
 						dequeueIfLuaFalse = true,
-						eventArgType = 0,
+						eventArgType = 2,
 						eventSpellID = 49428,
 						name = "Curtains for Rank 5",
 						uuid = "0f43b1cd-b737-b270-8467-200f5eaf8130",
 						version = 3,
 					},
 				},
-
+				
 				{
 					data = 
 					{
 						category = "Event",
 						dequeueIfLuaFalse = true,
-						eventArgOptionType = 0,
+						eventArgOptionType = 2,
 						eventEntityContentID = 14688,
 						name = "Ahriman Piece",
 						uuid = "93fedc7f-e709-1cc7-a45c-b052678a0864",
@@ -3451,17 +4632,17 @@ local tbl =
 			displayPath = "Draws/Ahriman Piece",
 			eventType = 3,
 			name = "Ahriman Curtains - Parting Blow",
-			uuid = "ac3d80d0-77b5-867b-ae3f-cc5066704ae5",
+			uuid = "1c005960-5de9-e466-b0f1-576de1090d6b",
 			version = 2,
 		},
 	},
-	
-	{
+
+{
 		data = 
 		{
 			actions = 
 			{
-
+				
 				{
 					data = 
 					{
@@ -3469,12 +4650,12 @@ local tbl =
 						actionLua = "local waitMs = math.max(0, (eventArgs.channelTimeMax or 0) * 1000) + 2000\n\nif not self.restoreStartedAt then\n    self.restoreStartedAt = Now()\nend\n\nif TimeSince(self.restoreStartedAt) < waitMs then\n    return\nend\n\nAnyoneCore.BST.Settings.Resummon = true\nself.restoreStartedAt = nil\nself.used = true",
 						conditions = 
 						{
-
+							
 							{
 								"c263a31f-21f2-52c3-91df-292ccde40c64",
 								true,
 							},
-
+							
 							{
 								"9eda2559-1be5-b408-b842-185bdb8bd905",
 								true,
@@ -3488,26 +4669,26 @@ local tbl =
 			},
 			conditions = 
 			{
-
+				
 				{
 					data = 
 					{
 						category = "Event",
 						dequeueIfLuaFalse = true,
-						eventArgType = 0,
+						eventArgType = 2,
 						eventSpellID = 49428,
 						name = "Curtains for Rank 5",
 						uuid = "c263a31f-21f2-52c3-91df-292ccde40c64",
 						version = 3,
 					},
 				},
-
+				
 				{
 					data = 
 					{
 						category = "Event",
 						dequeueIfLuaFalse = true,
-						eventArgOptionType = 0,
+						eventArgOptionType = 2,
 						eventEntityContentID = 14688,
 						name = "Ahriman Piece",
 						uuid = "9eda2559-1be5-b408-b842-185bdb8bd905",
@@ -3519,12 +4700,12 @@ local tbl =
 			eventType = 3,
 			name = "Ahriman Curtains - Restore Resummon",
 			timeout = 16,
-			uuid = "807bce71-bc4c-00a4-b77e-2b81cbab77f4",
+			uuid = "f6f70bd8-299f-e970-9167-6463ef3b296e",
 			version = 2,
 		},
 	},
-	
-	{
+
+{
 		data = 
 		{
 			actions = 
@@ -3569,9 +4750,8 @@ local tbl =
 			version = 2,
 		},
 	},
-	
-	
-	{
+
+{
 		data = 
 		{
 			actions = 
@@ -3660,8 +4840,8 @@ local tbl =
 			version = 2,
 		},
 	},
-	
-	{
+
+{
 		data = 
 		{
 			actions = 
@@ -3678,8 +4858,8 @@ local tbl =
 			version = 2,
 		},
 	},
-	
-	{
+
+{
 		data = 
 		{
 			actions = 
