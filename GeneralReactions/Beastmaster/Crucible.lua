@@ -4431,7 +4431,7 @@ local tbl =
 					data = 
 					{
 						aType = "Lua",
-						actionLua = "if eventArgs.entityID ~= Player.id then\n    self.used = true\n    return\nend\n\nlocal dangerChannel\nif eventArgs.buffID == 5537 then\n    dangerChannel = 49426\nelseif eventArgs.buffID == 5536 then\n    dangerChannel = 49425\nelse\n    self.used = true\n    return\nend\n\nlocal mt = MoogleTelegraphs and MoogleTelegraphs.Settings\nif mt and mt.aoeIDUserBlacklist then\n    mt.aoeIDUserBlacklist[dangerChannel] = nil\nend\n\nself.used = true",
+						actionLua = "if eventArgs.kind ~= \"Gain\" or eventArgs.entityID ~= Player.id then\n    self.used = true\n    return\nend\n\nlocal dangerChannel\nif eventArgs.buffID == 5537 then\n    dangerChannel = 49426\nelseif eventArgs.buffID == 5536 then\n    dangerChannel = 49425\nelse\n    self.used = true\n    return\nend\n\nlocal mt = MoogleTelegraphs and MoogleTelegraphs.Settings\nif mt and mt.aoeIDUserBlacklist then\n    mt.aoeIDUserBlacklist[dangerChannel] = nil\nend\n\nself.used = true",
 						conditions = 
 						{
 							
